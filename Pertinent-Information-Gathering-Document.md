@@ -29,16 +29,16 @@ team no:15
 
 ## SOLUTIONS :
 
-**The paper cup machine working principle of CAM mechanism : **The cam mechanism is a high auxiliary mechanism composed of three basic members: a cam, a follower and a frame. The cam is a member with a curved profile or groove, generally an active member for constant-speed rotary motion or reciprocating linear motion.
-
-Paper cup machine is a kind of equipment specially used in the production of paper products, in general, the production of paper cups is an iterative process, is through the continuous cycle of mechanical action afterlife output a steady stream of paper products. So, you know? Actually this kind of paper cup machine continuous repetitive movements are realized through the CAM mechanism of paper cup machine.
-
-General paper cup machine in the production, the machine CAM(Computer Added Manufacturing) will rotary motion of CAM mechanism, thereby promoting the follower of the machine according to certain requirements for reciprocating movement. In this process it is important to note, however, want to let the machine of follower and CAM point has more close contact, because they are point or line contact, so you need to done by spring or apply external gravity.
-
-In general, the paper cup machine CAM mechanism can make the machine for more complex motion rule of follower, thus realizing the cardboard production cycle, to produce more paper cups products requirements. Generally on the structure and design of CAM mechanism has the characteristics of simple, compact, can achieve a variety of complex movement, which makes it can not only has a good application in paper machine, also plays an important role in other devices.
+Although there are n number of crushers available throughout the internet and the market, there is no particular machine structured for a paper cup, but we can surely make very good use of other material crusher examples. What are the existing solutions for the need statement? There are some solutions which I would like to list out:
 
 -->**1). Manual Crusher :-** The crusher is completely based on manual mode. This type of crusher is very cost effective, portable and less space consumption. And this machine needs only mechanical components such as handle, spring system, baring system etc. But it might not be suitable for the cafeteria/canteen because of slow processing and total use of mechanical work Estimated cost of this machine is Rs. 2000/
 
 ![image](https://user-images.githubusercontent.com/105299035/167689566-ba0655f5-3531-435b-87c9-fc558f5b02ee.png)
+
+-->**2). Gear driven crusher :-** There is no idealistic machine with such mechanism as of now but building a machine with this mechanism is not much difficult. The working process of this machine is easy to understand and it also seems to be right option to have in a cafe or canteens. This machine converts the electrical energy to a mechanical energy to ease the process of crushing. The components needed for this machine are Gears, DC motor, metal block, and a programmed circuit for automation etc. Estimated cost of this machine is Rs. 5000/.
+
+
+![image](https://user-images.githubusercontent.com/105299035/167695193-43b96c83-0a7a-4493-be4b-ff6c10280e55.png)
+
 
 
