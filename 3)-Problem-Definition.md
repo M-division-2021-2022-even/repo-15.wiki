@@ -10,7 +10,8 @@
 
 
 
-## Observations and requirements after basic survey
+## Observations and requirements after basic survey 👍 
+
 
 1. Weight of machine must be light weight and easy to handle.
 
@@ -21,11 +22,73 @@ attempts.
 
 4. Number of cups to be crushed is at least 10 cups per minute
 
-5. Material to be used must be eco friendly and light weight
+5. Material to be used must be eco friendly and light weight.
 
-6. The machine must be portable
+6. The machine must be portable and user-friendly.
 
 7. Shape of the machine must be cubical for its
-
 stability.
 
+***
+
+
+
+## OBJECTIVES:
+
+Machine should operate Automatically.
+
+• Crushed cup should be directly dumped in disposed/storage bin.
+
+• Shape of the machine should be cubical.
+
+• Machine should be portable.
+
+• Machine should be User-friendly.
+
+• Machine should look aesthetic and should be ecofriendly.
+
+• The machine should me semi or complete automatic.
+
+• Battery should have good life.
+
+• It should be at least splash proof in design.
+
+
+***
+
+
+
+## CONSTRAINTS:
+
+• Only cups of dimensions 9cm X 5cm X 7cm (Aprrox.).
+
+• Dimensions of the machine should be 2ft X 2ft X 2ft.
+
+• Weight of the machine is supposed to be the
+5kg.
+
+•Capacity of machine should have occupancy of at least 3-4 cups.
+
+• Machine should crush 10 cups in a minute.
+
+• Budget to build the machine is 5000/-Rs.
+
+
+
+***
+## FUNCTION :
+•Machine should be battery powered or with plug.
+
+•It should have an LED Indicator.
+
+•It should crush/shred cups properly.
+
+•A storage box should be installed for storing wastes.
+
+•Can be used for both commercial and domestic use.
+
+
+***
+## ## **_#PROBLEM DEFINITION :_**
+
+Design a semi-automatic cup crushing machine which is portable, hygienic and user friendly and crusher has to be hidden within the machine for the purpose of safety and finishing type should be of powder rather than of solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups up to 75% of original dimension of cups and it's weight is less than 5 kg with minimum cost of 5000 and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. Machine should be able to detect the crushed cups and reject them before being crushed.
