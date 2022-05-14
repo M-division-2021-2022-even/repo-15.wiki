@@ -5,12 +5,15 @@
 
 ## Question And Answers
 
+***
 
 
 
 
 
-## Observations and requirements after basic survey 👍 
+
+
+## Observations and requirements after basic survey :
 
 
 1. Weight of machine must be light weight and easy to handle.
@@ -89,6 +92,6 @@ Machine should operate Automatically.
 
 
 ***
-## ## **_#PROBLEM DEFINITION :_**
+## **_PROBLEM DEFINITION :_**
 
 Design a semi-automatic cup crushing machine which is portable, hygienic and user friendly and crusher has to be hidden within the machine for the purpose of safety and finishing type should be of powder rather than of solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups up to 75% of original dimension of cups and it's weight is less than 5 kg with minimum cost of 5000 and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. Machine should be able to detect the crushed cups and reject them before being crushed.
