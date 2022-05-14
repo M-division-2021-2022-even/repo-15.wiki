@@ -1,5 +1,5 @@
 ## Need Statement
-**A cafeteria is planning to dispose of its used cups to a disposal unit by crushing the cups to minimize the size of the cups during transportation. So they are in need of a machine that crushes the cup.**
+**A cafeteria is planning to dispose of its used cups at a disposal unit by crushing the cups to minimize the size of the cups during transportation. So they are in need of a machine that crushes the cup.**
 ***
 
 
@@ -16,16 +16,16 @@
 ## Observations and requirements after basic survey :
 
 
-1. Weight of machine must be light weight and easy to handle.
+1. Weight of the machine must be lightweight and easy to handle.
 
 2. The machine should work fine for up to 15-20
 attempts.
 
-3. Cost of machine should be less than 5000.
+3. Cost of the machine should be less than 5000.
 
 4. Number of cups to be crushed is at least 10 cups per minute
 
-5. Material to be used must be eco friendly and light weight.
+5. Materials to be used must be eco-friendly and lightweight.
 
 6. The machine must be portable and user-friendly.
 
@@ -38,9 +38,9 @@ stability.
 
 ## OBJECTIVES:
 
-Machine should operate Automatically.
+ The machine should operate Automatically.
 
-• Crushed cup should be directly dumped in disposed/storage bin.
+• Crushed cups should be directly dumped in the disposal/storage bin.
 
 • Shape of the machine should be cubical.
 
@@ -50,11 +50,11 @@ Machine should operate Automatically.
 
 • Machine should look aesthetic and should be ecofriendly.
 
-• The machine should me semi or complete automatic.
+• The machine should be semi or completely automatic.
 
-• Battery should have good life.
+• Battery should have a good life.
 
-• It should be at least splash proof in design.
+• It should be at least splash-proof in design.
 
 
 ***
@@ -63,14 +63,14 @@ Machine should operate Automatically.
 
 ## CONSTRAINTS:
 
-• Only cups of dimensions 9cm X 5cm X 7cm (Aprrox.).
+• Only cups of dimensions 9cm X 5cm X 7cm (Approx.).
 
 • Dimensions of the machine should be 2ft X 2ft X 2ft.
 
 • Weight of the machine is supposed to be the
 5kg.
 
-•Capacity of machine should have occupancy of at least 3-4 cups.
+•Capacity of the machine should have an occupancy of at least 3-4 cups.
 
 • Machine should crush 10 cups in a minute.
 
@@ -94,4 +94,4 @@ Machine should operate Automatically.
 ***
 ## **_PROBLEM DEFINITION :_**
 
-Design a semi-automatic cup crushing machine which is portable, hygienic and user friendly and crusher has to be hidden within the machine for the purpose of safety and finishing type should be of powder rather than of solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups up to 75% of original dimension of cups and it's weight is less than 5 kg with minimum cost of 5000 and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making an extra storage. Machine should be able to detect the crushed cups and reject them before being crushed.
+Design a semi-automatic cup crushing machine which is portable, hygienic, and user friendly and crusher has to be hidden within the machine for the purpose of safety and the finishing type should be powder rather than solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups up to 75% of the original dimension of cups and its weight is less than 5 kg with a minimum cost of 5000 rupees and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making extra storage. The machine should be able to detect the crushed cups and reject them before being crushed.
