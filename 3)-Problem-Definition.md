@@ -5,6 +5,13 @@
 
 ## Question And Answers
 
+|S. No.| Questions |Answers| Objective | Function | Constraints |
+|----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
+|1|Hlo all sk is legend|
+|2|
+|3|
+|4|
+
 ***
 
 
@@ -57,6 +64,10 @@ stability.
 • It should be at least splash-proof in design.
 
 
+
+## Problem Definition Version 1.1
+
+
 ***
 
 
@@ -75,6 +86,9 @@ stability.
 • Machine should crush 10 cups in a minute.
 
 • Budget to build the machine is 5000/-Rs.
+
+
+## Problem Definition Version 1.2
 
 
 
