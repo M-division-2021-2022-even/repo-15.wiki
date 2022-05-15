@@ -8,7 +8,7 @@
 ***
 
 ## NEED STATEMENT: 
-A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
+**A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.**
 ***
 
 ## SOLUTIONS :
@@ -59,6 +59,8 @@ Easily just by exerting pressure through a piston. Estimated cost of this machin
 
 ![image](https://user-images.githubusercontent.com/105299035/168087519-6bb6f8a7-bc0c-4479-8b25-dbd168a099a7.png)
 
+***
+**_______________________________________________________________________________________________________________________________________________________________________________________**
 
 
 
@@ -70,7 +72,11 @@ Easily just by exerting pressure through a piston. Estimated cost of this machin
 
 
 
-## *--------------*-------------*------------*--------------*--------------*--------------*----------------*----------------*------------*--------------*
+
+
+
+***
+
 # PERTINENT INFORMATION 2.O
  NAME: Nisarga Kamble
  Roll No.:1321
