@@ -19,6 +19,8 @@
 |10|do you want to crush the cups or shred them?|crush||yes||
 |11|do you want to store the crushed cups in a container?|yes||yes||
 |12|should it be battery powered or direct?|battery powered||yes|| 
+|13|what's the cup size?|standard|yes||||
+|14|
 
 ***
 
