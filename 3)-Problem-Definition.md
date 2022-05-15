@@ -8,7 +8,7 @@
 |S. No.| Questions |Answers| Objective | Function | Constraints |
 |----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
 |1|do you need a automatic or non automatic one?|Automatic|yes||||
-|2|
+|2|What's your budget?|3000rs-6000rs|||yes|
 |3|
 |4|
 
