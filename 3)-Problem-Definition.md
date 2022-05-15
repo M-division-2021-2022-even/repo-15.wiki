@@ -76,9 +76,7 @@ stability.
 
 
 ## Problem Definition Version 1.1
-
-
-***
+Design a cubical-shaped semi-automatic cup crushing machine which must be portable,  and user-friendly. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a disposal bin directly after being crushed.
 
 
 
@@ -99,8 +97,7 @@ stability.
 
 
 ## Problem Definition Version 1.2
-
-
+Design a semi-automatic cup crushing machine that crushes the cups of dimensions 9cm X 5cm X 7cm (Approx.).The dimensions of the machine should be 2ft X 2ft X 2ft and its weight should be lesser than 5kg. The capacity of the machine should have an occupancy of at least 3-4 cups and should crush 10 cups in a minute. The cost of the machine should be lesser than 5000/-Rs.
 
 ***
 ## FUNCTION :
@@ -116,6 +113,10 @@ stability.
 
 
 ***
+## Problem Definition Version 1.3.:
+Design a semi-automatic cup crushing machine which crushes the cups properly and could be used for domestic as well as commercial use. The machine should be battery-powered or with a plug and should be provided with a storage box to store wastes. It must be able to give an indication (Using LED) after completion of the work.
+
+***
 ## **_PROBLEM DEFINITION :_**
 
-Design a semi-automatic cup crushing machine which is portable, hygienic, and user friendly and crusher has to be hidden within the machine for the purpose of safety and the finishing type should be powder rather than solid type. The machine is of dimensions 5 cubic ft and it must be able to crush the cups up to 75% of the original dimension of cups and its weight is less than 5 kg with a minimum cost of 5000 rupees and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making extra storage. The machine should be able to detect the crushed cups and reject them before being crushed.
+Design a semi-automatic cup crushing machine which is portable, hygienic, and user friendly and crusher has to be hidden within the machine for the purpose of safety and the finishing type should be powder rather than solid type. The machine is of dimensions 2x2x2 cubic ft and it must be able to crush the cups up to 75% of the original dimension of cups and its weight is less than 5 kg with a minimum cost of 5000 rupees and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making extra storage. The machine should be able to detect the crushed cups and reject them before being crushed.
