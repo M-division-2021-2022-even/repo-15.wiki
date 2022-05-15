@@ -5,14 +5,33 @@
 **Name :** Sparsh Kumar
 **Roll No :** 1369
 **Team :** 15
+***
 
 ## NEED STATEMENT: A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
+***
 
 ## SOLUTIONS :
 
 Although there are n number of crushers available throughout the internet and the market, there is no particular machine structured for a paper cup, but we can surely make very good use of other material crusher examples. What are the existing solutions for the need statement? There are some solutions which I would like to list out:
+**With the help of these links we can get proper and complete mechanism of whole process......**
 
 
+|S.No.| Topic |Reference Link|
+|-------|-----------------------------------------------|--------------------------|
+|1|Manufacturing Materials|https://dorecycling.com/blog/2015/01/26/can-crusher-manufacturing-materials/|
+|2|Automatic Pneumatic Operated Waste Can Crusher Machine|https://learnmech.com/automatic-pneumatic-operated-waste-can-crusher-machine/|
+|3|Design and Construction of A Can Crusher Machine|https://www.slideshare.net/AsilulKamal/design-and-construction-of-a-can-crusher-machine|
+
+**Following reference link will show whole ideas.......**
+https://youtu.be/8AvumLXbbVA
+
+
+
+
+
+
+
+***
 
 -->**1). Manual Crusher :-** The crusher is completely based on manual mode. This type of crusher is very cost effective, portable and less space consumption. And this machine needs only mechanical components such as handle, spring system, baring system etc. But it might not be suitable for the cafeteria/canteen because of slow processing and total use of mechanical work Estimated cost of this machine is Rs. 2000/
 
