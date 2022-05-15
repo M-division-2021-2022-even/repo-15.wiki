@@ -12,6 +12,8 @@
 
 Although there are n number of crushers available throughout the internet and the market, there is no particular machine structured for a paper cup, but we can surely make very good use of other material crusher examples. What are the existing solutions for the need statement? There are some solutions which I would like to list out:
 
+
+
 -->**1). Manual Crusher :-** The crusher is completely based on manual mode. This type of crusher is very cost effective, portable and less space consumption. And this machine needs only mechanical components such as handle, spring system, baring system etc. But it might not be suitable for the cafeteria/canteen because of slow processing and total use of mechanical work Estimated cost of this machine is Rs. 2000/
 
 ![image](https://user-images.githubusercontent.com/105299035/167689566-ba0655f5-3531-435b-87c9-fc558f5b02ee.png)
@@ -27,7 +29,10 @@ Easily just by exerting pressure through a piston. Estimated cost of this machin
 ![image](https://user-images.githubusercontent.com/105299035/168087268-e3704216-77de-4000-bd19-e40bc0b0d8a5.png)
 
 
--->**4)Roller Crusher :-** This is a semi-automated crushing machine which is user-controlled works on the input signal obtained by machine. It is very useful in crushing large number of cups in a very less time. The cups are carried into a machine through a conveyor belt or also can directly be dropped in a crusher which contains sharp blades to destroy it, then it is passed to a storage bean with the help of conveyor belt. We can make some changes like adding sensors which notices the storage and also can add another sensors which can count the total numbers of cups that are entering into the machine, along with this it can have a speed controller so that the amount of cups entering into crusher can be fastened. Estimated cost of the machine is 4000/-.
+-->**4)Roller Crusher :-**> 
+ This is a semi-automated crushing machine which is user-controlled works on the input signal obtained by machine. It is very useful in crushing large number of cups in a very less time. 
+  *  The cups are carried into a machine through a conveyor belt for safety purpose which contains sharp blades to destroy it, then it is passed to a storage bean with the help of conveyor belt.
+*  We can make some changes like adding sensors which notices the storage and also can add another sensors which can count the total numbers of cups that are entering into the machine, along with this it can have a speed controller so that the amount of cups entering into crusher can be fastened. 
 
 ![image](https://user-images.githubusercontent.com/105299035/168087519-6bb6f8a7-bc0c-4479-8b25-dbd168a099a7.png)
 
