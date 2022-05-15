@@ -7,7 +7,8 @@
 **Team :** 15
 ***
 
-## NEED STATEMENT: A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
+## NEED STATEMENT: 
+A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
 ***
 
 ## SOLUTIONS :
