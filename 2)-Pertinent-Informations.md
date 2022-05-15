@@ -71,15 +71,15 @@ Easily just by exerting pressure through a piston. Estimated cost of this machin
 
 
 ## *--------------*-------------*------------*--------------*--------------*--------------*----------------*----------------*------------*--------------*
-# ## PERTINENT INFORMATION 2.O
+# PERTINENT INFORMATION 2.O
  NAME: Nisarga Kamble
  Roll No.:1321
  Team:15
 
-#  # NEED STATEMENT:
+## NEED STATEMENT:
 We can witness a lot of paper cups overflowing from the dustbins of the metro station in Bengaluru. In order to prevent pollution and maintain cleanliness in public places like bus and train stations, canteens(especially Indira canteens), and public dustbins, we have hereby come up with an idea of a paper cup crushing machine, which would not only provide more space but also help in maintaining clean surroundings.
 
-## SOLUTIONS:
+## Solution:
 The solution we propose is a very simple yet effective one. Our idea is to create a paper cup crushing machine which would eliminate all the above-listed problems. Machines like bottle crushers can already be seen in many public places which have contributed a lot to keep the surroundings clean in a better and more effective way meanwhile, consuming lesser space.
 
 
