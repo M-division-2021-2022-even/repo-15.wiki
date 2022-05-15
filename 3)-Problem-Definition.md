@@ -9,8 +9,10 @@
 |----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
 |1|do you need a automatic or non automatic one?|Automatic|yes||||
 |2|What's your budget?|3000rs-6000rs|||yes|
-|3|
-|4|
+|3|What must be the size of the machine?|compact|yes|||
+|4|what should be the capacity of the machine?|4 cups|||yes|
+|5|which type of machine?|user friendly|yes||||
+|6|what should be the weight of the machine?|2-4kg|||yes|
 
 ***
 
