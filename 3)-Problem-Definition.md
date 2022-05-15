@@ -7,7 +7,7 @@
 
 |S. No.| Questions |Answers| Objective | Function | Constraints |
 |----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
-|1||do you need a automatic or non automatic one?|Automatic|yes|||
+|1|do you need a automatic or non automatic one?|Automatic|yes||||
 |2|
 |3|
 |4|
