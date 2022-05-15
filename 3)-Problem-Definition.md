@@ -13,6 +13,12 @@
 |4|what should be the capacity of the machine?|4 cups|||yes|
 |5|which type of machine?|user friendly|yes||||
 |6|what should be the weight of the machine?|2-4kg|||yes|
+|7|what should be the working period?|minimum 3 hours|||yes|
+|8|do you need any indicator?|with LED indicator||yes||
+|9|why you need crushing machine?|to reduce space and to recycling of cups||yes||
+|10|do you want to crush the cups or shred them?|crush||yes||
+|11|do you want to store the crushed cups in a container?|yes||yes||
+|12|should it be battery powered or direct?|battery powered||yes|| 
 
 ***
 
