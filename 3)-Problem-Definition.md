@@ -20,6 +20,14 @@
 |11|do you want to store the crushed cups in a container?|yes||yes||
 |12|should it be battery powered or direct?|battery powered||yes|| 
 |13|what's the cup size?|standard|yes||||
+|14|what must be time limit to prepare machine?|3 months|||yes|
+|15|what type of machine should it be? hushed or a bit clamorous?|hushed|yes|||
+|16|what kind of cups do you want to crush?|paper cups|||yes|
+|17|what is your colour preference?|blue|||yes|
+|18|what should be the battery life?|good|yes|||
+|19|do you want sensitive or splash proof machine?|splash proof|yes|||
+|20|build material|cardboard|yes|||
+|21|what's the purpose of the machine?|commercial use||yes||
 
 
 ***
