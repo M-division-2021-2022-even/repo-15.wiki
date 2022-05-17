@@ -65,7 +65,23 @@ This is a semi-automated crushing machine that is user-controlled and works on t
 The cups are carried into a machine through a conveyor belt for safety purposes which contains sharp blades to destroy them, then it is passed to a storage bean with the help of a conveyor belt.
 We can make some changes like adding sensors that notice the storage and also can add other sensors which can count the total numbers of cups and displays it on the LCD screen, that is entering into the machine, along with this it can have a LED Indicator for storage capacity. 
 
+**Concept 2 (BY : NISARGA)**
+
+A) JAW CRUSHER
+
+![Schematic-illustration-of-a-jaw-crusher-by-J-Quist](https://user-images.githubusercontent.com/105123774/168831671-852580ba-2d64-4dc3-8263-0741385f7e97.png)
+
+The jaw crusher is a workhorse and can commonly be seen as a mobile crushing unit. A principal illustration of the crusher is shown in the figure.There are two plates, one fixed and one moving. The moving one is driven by an eccentricity on the shaft, on which the flywheel sits. The rock material is fed in between the two plates and is compressed repeated times as it falls further down into the chamber. The size control is implemented by setting the gap between the two plates at the bottom of the crusher.
+
+![220px-Scheme_Jaw_Crusher](https://user-images.githubusercontent.com/105123774/168831132-34683bb8-eb62-4455-99d4-2ff9a8e57484.gif)
 
 
+B)HPGR (High Pressure Grinding Roller) crusher
+
+
+ ![crusher](https://user-images.githubusercontent.com/105123774/168833794-c04de303-3c8a-453a-b512-7bd66ee0b02b.png)
+
+
+A schematic illustration of an HPGR is shown in the figure. The HPGR machine is a roller crusher equipped with hydraulic cylinders pushing on the floating roller (left side in Figure) towards the fixed side, creating a compressed bed of rock. Both rollers are rotating with the same speed but in opposite directions. The paper cups are fed in between the two rollers and compressed. The high stress causes the cups to get compressed in no time, then pushed down and are directly stored in the disposal bins.The roller speed and the pressure being applied can be controlled using Arduino.
 
 
