@@ -20,16 +20,17 @@
 
 ## MORPHOLOGICAL CHART :-
 					
-Serial No.	Subfunctions	Means 1	Means 2	Means 3	Means 4
-1	INDICATIONS	LED indicator	Buzzer	LCD Display	Vibration
-2	CRUSHING PROCESS	Manual crusher	Gear driven crusher	Piston operated machine	Roller crusher
-3	COLLECTION OF CUPS	clutches	Gripper belt	Robot arm	Conveyor belt
-4	DISPOSING	bin	boxes	tray	plastic/jute bags
-5	Outer body of the machine	cardboard	PVC board	fibre glass	plywood
-6	Indicate when bin is full	Beep	Buzz	LED indicator	generate a tone
-7	Display number of cups crushed	LCD	OLED	AMOLED	POLED
-8	SENSORS	Infrared sensors	Ultrasonic sensors	Proximity sensors	Optical sensors
-9	STARTING OF MACHINE	Switch	Touchscreen	App	Remote
+|Serial No.|	Subfunction|	Means 1|Means 2|	Means 3|	Means 4|
+|----------|---------------|-----------|-------|---------------|---------------|
+|1|	INDICATIONS|	LED indicator|	Buzzer|	LCD Display|	Vibration|
+|2|	CRUSHING PROCESS|	Manual crusher|	Gear driven crusher|	Piston operated machine	|Roller crusher|
+|3|	COLLECTION OF CUPS|	clutches|	Gripper belt|	Robot arm|	Conveyor belt|
+|4|	DISPOSING|	bin|	boxes|	tray|	plastic/jute bags|
+|5|	Outer body of the machine|	cardboard|	PVC board|	fibre glass|	plywood|
+|6|	Indicate when bin is full|	Beep|	Buzz|	LED indicator|	generate a tone|
+|7|	Display number of cups crushed|	LCD	|OLED|	AMOLED|	POLED|
+|8|	SENSORS	|Infrared sensors|	Ultrasonic sensors|	Proximity sensors|	Optical sensors|
+|9|	STARTING OF MACHINE|	Switch	|Touchscreen|	App|	Remote|
 
 ## GENERATED CONCEPTS  
 
