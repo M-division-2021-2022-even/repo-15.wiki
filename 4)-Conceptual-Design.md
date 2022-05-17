@@ -22,12 +22,14 @@
 					
 |Serial No.|	Subfunction|	Means 1|Means 2|	Means 3|	Means 4|
 |----------|---------------|-----------|-------|---------------|---------------|
-|1|	INDICATIONS|	LED indicator ![LED3_2MA](https://user-images.githubusercontent.com/105123774/168845857-76bc8e4c-6e0a-4e6c-81dc-65d5dda53014.png)|	Buzzer ![piezo-buzzer-500x500](https://user-images.githubusercontent.com/105123774/168846322-2c99f6f3-0367-4798-8152-cfcf89952b5f.jpg)|	LCD Display ![51jy8enJluL _SX425_](https://user-images.githubusercontent.com/105123774/168846960-730606a3-e956-498a-b427-c77042d1f93b.jpg) |	Vibration ![vibration-motor](https://user-images.githubusercontent.com/105123774/168849124-f9eb6583-f1bc-42d8-ad52-e157934e9c90.jpg)|
+|1|	INDICATIONS|	LED indicator ![LED3_2MA](https://user-images.githubusercontent.com/105123774/168845857-76bc8e4c-6e0a-4e6c-81dc-65d5dda53014.png)|	Buzzer ![piezo-buzzer-500x500](https://user-images.githubusercontent.com/105123774/168846322-2c99f6f3-0367-4798-8152-cfcf89952b5f.jpg)|	LCD Display ![51jy8enJluL _SX425_](https://user-images.githubusercontent.com/105123774/168846960-730606a3-e956-498a-b427-c77042d1f93b.jpg) |	Vibration|
 |2|	CRUSHING PROCESS|	Manual crusher|	Gear-driven crusher|	Piston operated machine	|Roller crusher|
 |3|	COLLECTION OF CUPS|	Clutches|	Gripper belt|	Robot arm|	Conveyor belt|
 |4|	DISPOSING|	Bin|	Boxes|	tray|	Plastic/Jute bags|
 |5|	Outer body of the machine|	Cardboard|	PVC board|	Fibre-glass|	Plywood|
-|6|	Indicate when the bin is full|	Beep|	Buzz|	LED indicator|	Generate a tone|
+|6|	Indicate when the bin is full|	Beep|	Buzz|	LED indicator
+![LED INDICATOR 2](https://user-images.githubusercontent.com/105209163/168849457-a7e1db2f-d961-45f3-9b49-4b3c5013a4b3.jpg)
+|	Generate a tone|
 |7|	Display number of cups crushed|	LCD	|OLED|	AMOLED|	POLED|
 |8|	SENSORS	|Infrared sensors|	Ultrasonic sensors|	Proximity sensors|	Optical sensors|
 |9|	STARTING OF MACHINE|	Switch	|Touchscreen|	App|	Remote|
