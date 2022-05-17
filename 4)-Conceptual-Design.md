@@ -27,8 +27,7 @@
 |3|	COLLECTION OF CUPS|	Clutches|	Gripper belt|	Robot arm|	Conveyor belt|
 |4|	DISPOSING|	Bin|	Boxes|	tray|	Plastic/Jute bags|
 |5|	Outer body of the machine|	Cardboard|	PVC board|	Fibre-glass|	Plywood|
-|6|	Indicate when the bin is full|	Beep|	Buzz|	LED indicator![LED INDICATOR 2](https://user-images.githubusercontent.com/105209163/168849457-a7e1db2f-d961-45f3-9b49-4b3c5013a4b3.jpg)
-|	Generate a tone|
+|6|	Indicate when the bin is full|	Beep|	Buzz|	LED indicator![LED INDICATOR 2](https://user-images.githubusercontent.com/105209163/168849457-a7e1db2f-d961-45f3-9b49-4b3c5013a4b3.jpg)|	Generate a tone|
 |7|	Display number of cups crushed|	LCD	|OLED|	AMOLED|	POLED|
 |8|	SENSORS	|Infrared sensors|	Ultrasonic sensors|	Proximity sensors|	Optical sensors|
 |9|	STARTING OF MACHINE|	Switch	|Touchscreen|	App|	Remote|
