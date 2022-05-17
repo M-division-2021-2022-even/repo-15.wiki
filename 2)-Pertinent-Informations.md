@@ -135,6 +135,6 @@ The waste paper cup crusher has four main components; the feeding unit, the crus
 ![](https://www.machinemg.com/data/watermark/20190729/5d3eeb3856819.jpg)
 
 
-
+![]("C:\Users\Lenovo\Pictures\IMG_20201115_165726.jpg")
 
 
