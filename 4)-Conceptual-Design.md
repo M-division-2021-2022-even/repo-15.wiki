@@ -1,6 +1,6 @@
 ## ESTABLISHING FUNCTIONS :-
 
-|TEAM 15|Functions from user perspective|functions from designer perspective|
+|S. No.|Functions from user perspective|functions from designer perspective|
 |-------|-------------------------------|-----------------------------------|		
 |1|	Indicator after completion|	LED indicator|
 |2|	Continuous power supply|	Battery powered or plug in|
