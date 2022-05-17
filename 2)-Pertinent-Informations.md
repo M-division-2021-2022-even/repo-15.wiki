@@ -118,8 +118,8 @@ The crushed cups once crushed will pass through the rectangular slots provided a
 
 
 ***
-# pertinent information 3.0
-name:sushma bhat
+# Pertinent information 3.0
+name: Sushma Bhat
 roll.no:1323
 team:15
 ## need statement: A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
