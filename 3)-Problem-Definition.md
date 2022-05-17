@@ -8,7 +8,7 @@
 |S. No.| Questions |Answers| Objective | Function | Constraints |
 |----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
 |1|do you need an automatic or nonautomatic one?|Automatic|yes||||
-|2|What's your budget?|3000rs-6000rs|||yes|
+|2|What's your budget?|3000rs-4000rs|||yes|
 |3|What must be the size of the machine?|compact|yes|||
 |4|what should be the capacity of the machine?|4 cups|||yes|
 |5|which type of machine?|user friendly|yes||||
