@@ -128,6 +128,7 @@ team:15
  materials used:
                 Hopper,Crushing chamber,Spiral blade,Counter weight,Transmission shaft,Bearing,belt,pulley,etc.
 ## Mechanism:
+
             The waste paper cup crusher has four main components; the feeding unit, the crushing unit, the power unit The  feeding  unit and the machine frame. the feeding unit is made  of mild  steel. Hopper is the section through which  the waste paper cup is fed into the crushing unit. The crushing unit is where the waste paper cup is cut into smaller sizes either through shredding or impact force of a shredder or a crusher. The crushing chamber consists of a shaft. Attached to the shaft are cutters made of mild steel flat  blade of welded to cylindrical drum  to form spiral blade. The rubbing of the spiral blade against the stationary blade  when the  machine is loaded with the materials to  be processed brings about the crushing effect  on the plates fed in. The crushed paper cups passes through an outlet  of the machine.the crushed waste  paper cups  discharge  freely  from  the  crushing  unit  through  the  outlet.  The  machine  is powered by  electric motor. processes involved in recycling paper cups. The processes are paper cup waste collection, screen, size reduction, packaging. 
 ## Link:https://www.researchgate.net/publication/347479193_Design_and_Development_of_Plastic_Crusher_for_a_More_Efficient_Waste_Management_Practice
 
