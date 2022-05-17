@@ -7,7 +7,7 @@
 
 |S. No.| Questions |Answers| Objective | Function | Constraints |
 |----|----------------------------------|---------------------------|--------------------|--------------|-----------------|
-|1|do you need a automatic or non automatic one?|Automatic|yes||||
+|1|do you need an automatic or nonautomatic one?|Automatic|yes||||
 |2|What's your budget?|3000rs-6000rs|||yes|
 |3|What must be the size of the machine?|compact|yes|||
 |4|what should be the capacity of the machine?|4 cups|||yes|
@@ -46,7 +46,7 @@
 2. The machine should work fine for up to 15-20
 attempts.
 
-3. Cost of the machine should be less than 5000.
+3. Cost of the machine should be less than 4000Rs.
 
 4. Number of cups to be crushed is at least 10 cups per minute
 
@@ -84,7 +84,7 @@ stability.
 
 
 ## Problem Definition Version 1.1
-Design a cubical-shaped semi-automatic cup crushing machine which must be portable,  and user-friendly. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a disposal bin directly after being crushed.
+Design a cubical-shaped semi-automatic cup crushing machine which must be portable,  and user-friendly. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a container directly after being crushed.
 
 
 
@@ -92,20 +92,20 @@ Design a cubical-shaped semi-automatic cup crushing machine which must be portab
 
 • Only cups of dimensions 9cm X 5cm X 7cm (Approx.).
 
-• Dimensions of the machine should be 2ft X 2ft X 2ft.
+• Dimensions of the machine should be 2ft X 1ft X 1ft
 
 • Weight of the machine is supposed to be the
-5kg.
+4kg.
 
 •Capacity of the machine should have an occupancy of at least 3-4 cups.
 
 • Machine should crush 10 cups in a minute.
 
-• Budget to build the machine is 5000/-Rs.
+• Budget to build the machine is 4000/-Rs.
 
 
 ## Problem Definition Version 1.2
-Design a cubical-shaped semi-automatic cup crushing machine which is portable and user-friendly that crushes the cups of dimensions 9cm X 5cm X 7cm (Approx.).The dimensions of the machine should be 2ft X 2ft X 2ft and its weight should be lesser than 5kg. The capacity of the machine should have an occupancy of at least 3-4 cups and should crush 10 cups in a minute and can work for long time, at least for 3hrs. The cost of the machine should be lesser than 5000/-Rs. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a disposal bin directly after being crushed.
+Design a cubical-shaped semi-automatic cup crushing machine which is portable and user-friendly that crushes the cups of dimensions 9cm X 5cm X 7cm (Approx.).The machine should be of 2 cubic ft in size and its weight should be lesser than 4kg. The capacity of the machine should have an occupancy of at least 3-4 cups and should crush 10 cups in a minute and can work for long time, at least for 3hrs. The cost of the machine should be lesser than 4000/-Rs. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a disposal bin directly after being crushed.
 
 
 
@@ -113,11 +113,11 @@ Design a cubical-shaped semi-automatic cup crushing machine which is portable an
 ## FUNCTION :
 •Machine should be battery powered or with plug.
 
-•It should have an LED Indicator.
+•It should have an Indicator.
 
 •It should crush/shred cups properly.
 
-•A storage box should be installed for storing wastes.
+•A container should be installed for storing wastes.
 
 •Can be used for both commercial and domestic use.
 
@@ -126,4 +126,4 @@ Design a cubical-shaped semi-automatic cup crushing machine which is portable an
 ***
 ## **_PROBLEM DEFINITION :_**
 
-Design a semi-automatic cup crushing machine which is portable, hygienic, and user friendly and crusher has to be hidden within the machine for the purpose of safety and the finishing type should be powder rather than solid type. The machine is of dimensions 2x2x2 cubic ft and it must be able to crush the cups up to 75% of the original dimension of cups and its weight is less than 5 kg with a minimum cost of 5000 rupees and it must be of electrical driven. It must be able to give an indication (Using LED) after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making extra storage. The machine should be able to detect the crushed cups and reject them before being crushed.
+Design a semi-automatic cup crushing machine which is portable, hygienic, and user friendly and crusher has to be hidden within the machine for the purpose of safety and the finishing must be of solid type. The machine is of dimensions 2 cubic ft and it must be able to crush the cups up to 75% of the original dimension of cups and its weight should be less than 4 kg with a minimum cost of 4000 rupees. It must be able to give an indication after completion of the work and an automatic belt driver should be exposed and be able to carry cups to the crusher for purpose of safety and machine should work silently with less power consumption and depending on their sorts machine should be capable of making extra storage. The machine should be able to detect the crushed cups and reject them before being crushed.
