@@ -23,7 +23,7 @@
 |Serial No.|	Subfunction|	Means 1|Means 2|	Means 3|	Means 4|
 |----------|---------------|-----------|-------|---------------|---------------|
 |1|	INDICATIONS|	LED indicator ![LED3_2MA](https://user-images.githubusercontent.com/105123774/168845857-76bc8e4c-6e0a-4e6c-81dc-65d5dda53014.png)|	Buzzer ![piezo-buzzer-500x500](https://user-images.githubusercontent.com/105123774/168846322-2c99f6f3-0367-4798-8152-cfcf89952b5f.jpg)|	LCD Display ![51jy8enJluL _SX425_](https://user-images.githubusercontent.com/105123774/168846960-730606a3-e956-498a-b427-c77042d1f93b.jpg) |	Vibration|
-|2|	CRUSHING PROCESS|	Manual crusher ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTifkvLbHr2i3tTGzj19mxkzwWk8lwWJ9EAXw&usqp=CAU)|	Gear-driven crusher|	Piston operated machine	|Roller crusher|
+|2|	CRUSHING PROCESS|	Manual crusher ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTifkvLbHr2i3tTGzj19mxkzwWk8lwWJ9EAXw&usqp=CAU)|	Gear-driven crusher ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR6O4YuSB_kOuNHXghZD-XPru64UzHMIFobwg&usqp=CAU)|	Piston operated machine ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQafrSN-WtFZmHcYvKPbKJ04EDli1tY9GlpEQ&usqp=CAU)	|Roller crusher ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRBLPt9_x60pEvshY3TumMlq68MUTALSjBKhw&usqp=CAU)|
 |3|	COLLECTION OF CUPS|	Clutches|	Gripper belt|	Robot arm|	Conveyor belt|
 |4|	DISPOSING|	Bin|	Boxes|	tray|	Plastic/Jute bags|
 |5|	Outer body of the machine|	Cardboard|	PVC board|	Fibre-glass|	Plywood|
