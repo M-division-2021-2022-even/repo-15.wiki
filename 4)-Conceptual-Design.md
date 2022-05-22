@@ -101,4 +101,5 @@ A motor is connected to a nut-bolt which is further connected to two rods. The r
 
 ** Concept 3(By:Sushma):
 Gyratory Crusher:
-![]("C:\Users\Lenovo\Pictures\IMG_20220522_211809.jpg")
+
+![IMG_20220522_211809](https://user-images.githubusercontent.com/104909849/169706881-cac57390-7601-4cdc-8eea-89a56914e548.jpg)
