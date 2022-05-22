@@ -51,6 +51,7 @@ B)
 ![image](https://user-images.githubusercontent.com/105299035/168800756-e290f72b-371a-4275-8cfe-85ba31845df9.png)
 
 
+
 When the cup are dropped in the machine through a robot arm, the machine detects the input of the cups and indicates the entry of the cup through buzzer Thereafter it is taken to the section where blades are present . The blades are linked to a motor as the motor rotates the blades also start rotating and the cups are crushed and stored in a box.
 
 
@@ -65,6 +66,10 @@ This is a semi-automated crushing machine that is user-controlled and works on t
 
 The cups are carried into a machine through a conveyor belt for safety purposes which contains sharp blades to destroy them, then it is passed to a storage bean with the help of a conveyor belt.
 We can make some changes like adding sensors that notice the storage and also can add other sensors which can count the total numbers of cups and displays it on the LCD screen, that is entering into the machine, along with this it can have a LED Indicator for storage capacity. 
+
+
+![image](https://user-images.githubusercontent.com/105299035/169690504-71e6d6ef-4651-434d-85a6-9cea2c9065e4.png)
+
 
 **Concept 2 (BY : NISARGA)**
 
