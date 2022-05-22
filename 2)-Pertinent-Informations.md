@@ -122,7 +122,7 @@ The crushed cups once crushed will pass through the rectangular slots provided a
 name: Sushma Bhat
 roll.no:1323
 team:15
-## need statement: A canteen is planning to dispose of its used cups to disposal unit by crushing the cups to minimize the size of the cups or to recycle it. So they are in need of a machine that crushes the cup.
+## need statement: 
 ## Solution:
            Plastic crusher is a machine that reduces used paper cup to smaller  sizes to enhance its portability.
  materials used:
