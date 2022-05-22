@@ -96,6 +96,9 @@ C) Photovoltaic powered crushers:
 
 
 A motor is connected to a nut-bolt which is further connected to two rods. The rods are having gears on them as the motor starts rotating, bolt moves forward and the rods which are further connected to the metal plate also start moving and hence the cups are crushed. The whole machine is driven by the photoelectric effect. The cups after being crushed are collected in the storage bin. The sensor in the storage bin gives an indication when full.
+
+
+
 ** Concept 3(By:Sushma):
 Gyratory Crusher:
 ![]("C:\Users\Lenovo\Pictures\IMG_20220522_211809.jpg")
