@@ -99,8 +99,10 @@ A motor is connected to a nut-bolt which is further connected to two rods. The r
 
 
 
-** Concept 3(By:Sushma):
-Gyratory Crusher:
+** ## Concept 3(By:Sushma):
+
+## Gyratory Crusher:
 
 ![IMG_20220522_211809](https://user-images.githubusercontent.com/104909849/169706881-cac57390-7601-4cdc-8eea-89a56914e548.jpg)
+
 A gyratory crusher includes a solid cone set on a revolving shaft and placed within a hollow body,which has conical or vertical sloping sides.material is crushed when the crushing surfaces approach each other and the crushed products fall through the discharging opening.
