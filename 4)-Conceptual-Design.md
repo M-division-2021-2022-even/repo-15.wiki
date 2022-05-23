@@ -95,7 +95,7 @@ C) Photovoltaic powered crushers:
 ![image](https://user-images.githubusercontent.com/105123774/168840736-52e87420-4573-4548-8f9f-13a942bce10e.png)
 
 
-A motor is connected to a nut-bolt which is further connected to two rods. The rods are having gears on them as the motor starts rotating, bolt moves forward and the rods which are further connected to the metal plate also start moving and hence the cups are crushed. The whole machine is driven by the photoelectric effect. The cups after being crushed are collected in the storage bin. The sensor in the storage bin gives an indication when full.
+A motor is connected to a nut-bolt which is further connected to two rods. The rods are having gears on them as the motor starts rotating, bolt moves forward and the rods which are further connected to the metal plate also start moving hence the cups are crushed. The whole machine is driven by the photoelectric effect. The cups after being crushed are collected in the storage bin. The sensor in the storage bin gives an indication when full.
 
 
 
@@ -105,4 +105,4 @@ A motor is connected to a nut-bolt which is further connected to two rods. The r
 
 ![IMG_20220522_211809](https://user-images.githubusercontent.com/104909849/169706881-cac57390-7601-4cdc-8eea-89a56914e548.jpg)
 
-A gyratory crusher includes a solid cone set on a revolving shaft and placed within a hollow body,which has conical or vertical sloping sides.material is crushed when the crushing surfaces approach each other and the crushed products fall through the discharging opening.
+A gyratory crusher includes a solid cone set on a revolving shaft and placed within a hollow body, which has conical or vertical sloping sides. material is crushed when the crushing surfaces approach each other and the crushed products fall through the discharging opening.
