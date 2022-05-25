@@ -64,7 +64,7 @@ C)
 
 This is a semi-automated crushing machine that is user-controlled and works on the input signal obtained by the machine. It is very useful in crushing the large number of cups in very less time.
 
-The cups are carried into a machine through a conveyor belt for safety purposes which contains sharp blades to destroy them, then it is passed to a storage bean with the help of a conveyor belt.
+The cups are carried into a machine through a conveyor belt for safety purposes which contains sharp rollers to destroy them by passing cups in between of that rollers, then it is passed to a storage bin with the help of a conveyor belt.
 We can make some changes like adding sensors that notice the storage and also can add other sensors which can count the total numbers of cups and displays it on the LCD screen, that is entering into the machine, along with this it can have a LED Indicator for storage capacity. 
 
 
