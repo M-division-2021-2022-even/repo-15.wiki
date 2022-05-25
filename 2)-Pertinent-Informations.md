@@ -119,10 +119,10 @@ The crushed cups once crushed will pass through the rectangular slots provided a
 
 ***
 # Pertinent information 3.0
-name: Sushma Bhat
+name: SUSHMA BHAT
 roll.no:1323
 team:15
-## need statement: 
+## need statement: There is a need of crushing machine in a Canteen in order to reduce the size of used paper cup so that they can store more number of cups.so we need to design a paper cup crushing machine which is user friendly. 
 ## Solution:
            Plastic crusher is a machine that reduces used paper cup to smaller  sizes to enhance its portability.
  materials used:
