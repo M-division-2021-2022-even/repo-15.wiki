@@ -110,9 +110,7 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 
 
 ***
-## FUNCTION :
-•Machine should be battery powered or with plug.
-
+## FUNCTION 
 •It should have an Indicator.
 
 •It should crush/shred cups properly.
