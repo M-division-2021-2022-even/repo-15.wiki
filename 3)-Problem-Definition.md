@@ -15,19 +15,15 @@
 |6|what should be the weight of the machine?|2-4kg|||yes|
 |7|what should be the working period?|minimum 3 hours|||yes|
 |8|do you need any indicator?|with LED indicator||yes||
-|9|why you need crushing machine?|to reduce space and to recycling of cups||yes||
+|9|why you need a crushing machine?|to reduce space and to recycling of cups||yes||
 |10|do you want to crush the cups or shred them?|crush||yes||
 |11|do you want to store the crushed cups in a container?|yes||yes||
-|12|should it be battery powered or direct?|battery powered||yes|| 
-|13|what's the cup size?|standard|yes||||
-|14|what must be time limit to prepare machine?|3 months|||yes|
-|15|what type of machine should it be? hushed or a bit clamorous?|hushed|yes|||
-|16|what kind of cups do you want to crush?|paper cups|||yes|
-|17|what is your colour preference?|blue|||yes|
-|18|what should be the battery life?|good|yes|||
-|19|do you want sensitive or splash proof machine?|splash proof|yes|||
-|20|build material|cardboard|yes|||
-|21|what's the purpose of the machine?|commercial use||yes||
+|12|what's the cup size?|standard|yes||||
+|13|what must be time limit to prepare the machine?|3 months|||yes|
+|14|what type of machine should it be? hushed or a bit clamorous?|hushed|yes|||
+|15|what kind of cups do you want to crush?|paper cups|||yes|
+|16|do you want sensitive or splash-proof machine?|splash proof|yes|||
+|17|what's the purpose of the machine?|commercial use||yes||
 
 
 ***
