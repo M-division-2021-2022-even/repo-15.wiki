@@ -15,8 +15,8 @@
 
 
 ## FUNCTION TREE :-
-![image](https://user-images.githubusercontent.com/105299035/170879862-350ac1b3-f0b0-46db-bf83-f6dc29980ff9.png)
 
+![image](https://user-images.githubusercontent.com/105299035/170880018-097828f9-c7c3-4d35-a7c5-ee32547b8c53.png)
 
 
 ## MORPHOLOGICAL CHART :-
@@ -39,23 +39,7 @@
 
 **Concept 1 (BY : SPARSH)**
 
-A)
 
-![image](https://user-images.githubusercontent.com/105299035/168795893-f1a4cd2e-4b2e-4eb0-b75d-8e72bdaf996b.png)
-
-
-The machine is started through a switch and as the cup is put on the machine it moves towards the process section through conveyor belt and get sensed through the IR sensor and moves towards the roller crusher part where it gets crushed and dropped directly to our storage bin.					
-		
-B)
-
-![image](https://user-images.githubusercontent.com/105299035/168800756-e290f72b-371a-4275-8cfe-85ba31845df9.png)
-
-
-
-When the cup are dropped in the machine through a robot arm, the machine detects the input of the cups and indicates the entry of the cup through buzzer Thereafter it is taken to the section where blades are present . The blades are linked to a motor as the motor rotates the blades also start rotating and the cups are crushed and stored in a box.
-
-
-C)
 
 ![image](https://user-images.githubusercontent.com/105299035/168801309-bd45e2cd-d7d4-4cbb-bee5-90ad8d53c5d6.png)
 
@@ -73,7 +57,7 @@ We can make some changes like adding sensors that notice the storage and also ca
 
 **Concept 2 (BY : NISARGA)**
 
-A) JAW CRUSHER
+ JAW CRUSHER
 
 ![Schematic-illustration-of-a-jaw-crusher-by-J-Quist](https://user-images.githubusercontent.com/105123774/168831671-852580ba-2d64-4dc3-8263-0741385f7e97.png)
 
