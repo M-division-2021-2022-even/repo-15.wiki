@@ -82,21 +82,6 @@ The jaw crusher is a workhorse and can commonly be seen as a mobile crushing uni
 ![220px-Scheme_Jaw_Crusher](https://user-images.githubusercontent.com/105123774/168831132-34683bb8-eb62-4455-99d4-2ff9a8e57484.gif)
 
 
-B)HPGR (High Pressure Grinding Roller) crusher
-
-
- ![crusher](https://user-images.githubusercontent.com/105123774/168833794-c04de303-3c8a-453a-b512-7bd66ee0b02b.png)
-
-
-A schematic illustration of an HPGR is shown in the figure. The HPGR machine is a roller crusher equipped with hydraulic cylinders pushing on the floating roller (left side in Figure) towards the fixed side, creating a compressed bed of rock. Both rollers are rotating with the same speed but in opposite directions. The paper cups are fed in between the two rollers and compressed. The high stress causes the cups to get compressed in no time, then pushed down and are directly stored in the disposal bins.The roller speed and the pressure being applied can be controlled using Arduino.
-
-C) Photovoltaic powered crushers:
-
-![image](https://user-images.githubusercontent.com/105123774/168840736-52e87420-4573-4548-8f9f-13a942bce10e.png)
-
-
-A motor is connected to a nut-bolt which is further connected to two rods. The rods are having gears on them as the motor starts rotating, bolt moves forward and the rods which are further connected to the metal plate also start moving hence the cups are crushed. The whole machine is driven by the photoelectric effect. The cups after being crushed are collected in the storage bin. The sensor in the storage bin gives an indication when full.
-
 
 **Concept 3(By:Sushma):**
 
