@@ -15,7 +15,7 @@
 
 
 ## FUNCTION TREE :-
-![image](https://user-images.githubusercontent.com/105299035/170836228-9326c232-62a1-43d9-abbc-6b13c4901119.png)
+![image](https://user-images.githubusercontent.com/105299035/170879862-350ac1b3-f0b0-46db-bf83-f6dc29980ff9.png)
 
 
 
