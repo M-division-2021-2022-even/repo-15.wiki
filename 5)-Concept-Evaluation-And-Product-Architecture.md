@@ -33,5 +33,41 @@ By studying and analyzing the pugh chart we can clearly select design 1 has our 
 ## FUNCTION CLUSTERING :-
 ![image](https://user-images.githubusercontent.com/105299035/170937914-4515a305-247c-4e7b-a3e0-d7c2c2c828b2.png)
 
+## INTERACTION BETWEEN SUBSYSTEMS
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+SL. No. | Subsystem
+-- | --
+1 | Pass the cup
+2 | Start the crusher
+3 | Count the number of cups
+4 | Indication
+
+**Interaction with subsystem 1:**
+
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+-- | -- | -- | --
+Spatial |   |   |  
+Data | S | S | S
+Material | S | S | S
+
+
+**Interaction with subsystem 2:**
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+Subsystem 2 | Subsystem 1 | subsystem 3 | subsystem 4
+-- | -- | -- | --
+Spatial |   |   |  
+Data | S | S | S
+Material | S | S |  
+
+**Interaction with subsystem 2:**
 
 
