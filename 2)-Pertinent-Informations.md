@@ -139,9 +139,11 @@ Name: Rohit.A.K
 Roll.no:1344
 Team:15
 
-## Need statement: There need of crushing machine in a tea cafe in order to reduce the size of the used paper cups so that it will be easy to controll the wastage and does not need more space to store waste cups.
+## Need statement:
+ There need of crushing machine in a tea cafe in order to reduce the size of the used paper cups so that it will be easy to controll the wastage and does not need more space to store waste cups.
 
-## Solution: Hammer crusher is machine that reduce the size of cups in order make less storage space for the waste cups.
+## Solution: 
+Hammer crusher is machine that reduce the size of cups in order make less storage space for the waste cups.
 
 ## Mechanism:
         
@@ -149,4 +151,4 @@ The motor drives the rotor to rotate at a high speed through belt, and on the ro
 
 ![Hammer_Crusher](https://user-images.githubusercontent.com/105209163/170886204-b3c6d464-8fe5-469a-9e67-4fb709bf525f.jpg)
 
-### Link:http://www.crusher-mills.com/Hammer_Crusher.html
+Link:http://www.crusher-mills.com/Hammer_Crusher.html
