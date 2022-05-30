@@ -29,7 +29,7 @@
 |13 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  |
 |14 | Why you need crushing machine? | To crush cups |   | Yes |  |
 |15| Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  
-|16|Shape preference for machine?|Cubical|
+|16|Shape preference for machine?|Cubical|Yes
 
 
 
