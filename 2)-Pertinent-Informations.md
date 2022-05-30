@@ -152,4 +152,4 @@ The motor drives the rotor to rotate at a high speed through belt, and on the ro
 
 ![Hammer_Crusher](https://user-images.githubusercontent.com/105209163/170886204-b3c6d464-8fe5-469a-9e67-4fb709bf525f.jpg)
 
-Link:http://www.crusher-mills.com/Hammer_Crusher.html
+**Link**:http://www.crusher-mills.com/Hammer_Crusher.html
