@@ -20,18 +20,16 @@
 |4 | What's your budget? | 3000rs--4000rs |   |   | Yes|
 |5 | What's the cup size? | Standard | Yes |   |  |
 |6 | Whats should be the capacity of the machine? | 1 Cup |   |   | Yes|
-|7 | Do you need an indicator ? | Yes |   | Yes |  
-|8 | Will machine be a noiseless machine? | Noiseless | Yes |   |  
-|9 | What should be the weight of the machine? | 2-4kg |   |   | Yes|
-|10 | What kind of cups do you want to crush? | Paper cups |   |   | Yes|
-|11 | Which type of machine? | User-friendly | Yes |   |  |
-|12 | What is your color preference? | Aesthetic and good looking | Yes |   |  |
-|13 | What should be the working period? | Minimum 3 hrs |   |   | Yes|
-|14 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  |
-|15 | Why you need crushing machine? | To crush cups |   | Yes |  |
-|16 | Do you want to crush the cups or shred them? | Crush |   | Yes |  |
-|17 | Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  |
-|18 | What's the purpose of the machine? | Commercial use | Yes |   |  |
+|7 | Do you need an indicator ? | Yes |   | Yes |   
+|8| What should be the weight of the machine? | 2-4kg |   |   | Yes|
+|9 | What kind of cups do you want to crush? | Paper cups |   |   | Yes|
+|10 | Which type of machine? | User-friendly | Yes |   |  |
+|11 | What is your color preference? | Aesthetic and good looking | Yes |   |  |
+|12 | What should be the working period? | Minimum 3 hrs |   |   | Yes|
+|13 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  |
+|14 | Why you need crushing machine? | To crush cups |   | Yes |  |
+|15| Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  |
+|16 | What's the purpose of the machine? | Commercial use | Yes |   |  |
 
 <!--EndFragment-->
 </body>
