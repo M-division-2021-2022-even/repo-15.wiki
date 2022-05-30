@@ -93,6 +93,6 @@ In this machine paper cup enters through robotic arm. Remote is used to start th
 
 
 
-This hydraulic system controls the movement of 3 basic circuits. One is the action of the fixed hydraulic locking hydraulic cylinder, the second is the hydraulic motor that adjusts the gap between the moving and fixed unit . The third is the way of the hydraulic cylinder when the iron is released and cleaned. By this the cups are crushed through this is mechanism.
+This hydraulic system controls the movement of 3 basic circuits. One is the action of the fixed hydraulic locking hydraulic cylinder, the second is the hydraulic motor that adjusts the gap between the moving and fixed unit . The third is the way of the hydraulic cylinder when the iron is released and cleaned. By this the cups are crushed through this mechanism.
 
 
