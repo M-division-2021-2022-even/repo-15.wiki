@@ -1,18 +1,28 @@
 ## ESTABLISHING FUNCTIONS :-
 
-|S. No.|Functions from user perspective|functions from designer perspective|
-|-------|-------------------------------|-----------------------------------|		
-|1|	Indicator after completion|	 indicator|
-|2|	Continuous power supply|	Battery powered or plug in|
-|3|	Crushing of the paper cup|	To reduce the size of the cup|
-|4|	Machine should be safe to use|	Crusher will be covered|
-|5	|Store the crushed cup	|A storage bin for crushed cups|
-|6|	Machine should crush the cups itself|	It will be semi-automated in design|
-|7|	Indicate when the storage bin is full|	LED indicator| 
-|8|	Display the number of cups crushed|	LCD indicator|
-|9|	Crush the cups to a small size	|Crusher will be installed|
-|10|	Can work for both commercial and domestic|	Crusher can be used for commercial use|
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
+
+
+|Sl no. | Functions from User Perspective | Functions from Designer perspective|
+|-------|-------------------------------|-----------------------------------|		
+|1 | Completion alert | LED Indicator|
+|2 | Crushing Process | Roller Crusher|
+|3 | Collection | By conveyor belt|
+|4 | Disposing of cups | By conveyor belt|
+|5 | Crushed cup storage | Storage bin|
+|6 | Starting of machine | By switch|
+|7 | Storage Indicator | Buzzer Indicator|
+|8 | Count of cups | LCD Display|
+|9 | Crush the cups | Crusher will be installed|
+|10 | Can work for both commercial and domestic | Crusher can be used for commercial use|
+
+
+<!--EndFragment-->
+</body>
+</html>
 
 ## FUNCTION TREE :-
 
