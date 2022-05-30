@@ -45,6 +45,9 @@ SL. No. | Subsystem
 3 | Count the number of cups
 4 | Indication
 
+![image](https://user-images.githubusercontent.com/105299035/170954462-1c804d4c-4140-4dbd-b3ca-f7cb2325db63.png)
+
+
 **Interaction with subsystem 1:**
 
 
