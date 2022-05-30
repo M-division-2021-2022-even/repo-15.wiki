@@ -99,9 +99,6 @@ In this machine paper cup enters through robotic arm. Remote is used to start th
 
 
 
-![WhatsApp Image 2022-05-25 at 8 29 12 AM](https://user-images.githubusercontent.com/105209163/170172284-723ed454-2e7c-4559-ac4e-e3596920eb5c.jpeg)
-
-
 
 This hydraulic system controls the movement of 3 basic circuits. One is the action of the fixed hydraulic locking cylinder, the second is the hydraulic motor that adjusts the gap between the moving and fixed unit . The third is the way of the hydraulic cylinder when the iron is released and cleaned. By this the cups are crushed through this mechanism.
 
