@@ -145,7 +145,7 @@ Team:15
 
 ## Mechanism:
         
-The motor drives the rotor to rotate at a high speed through belt, and on the rotor there are series of hammers. When the cups get into the working area of hammers, the rotating hammers with high rotation speed will crush the cups whicn get into the working area of hammers. The crushed cups meeting required size can be discharged from outlet and finally the larger size cups are brought back to the crushing area by the hammers for being re-crushed until they reach the required size.
+The motor drives the rotor to rotate at a high speed through belt, and on the rotor there are series of hammers. When the cups get into the working area of hammers, the rotating hammers with high rotation speed will crush the cups which get into the working area of hammers. The crushed cups meeting required size can be discharged from outlet and finally the larger size cups are brought back to the crushing area by the hammers for being re-crushed until they reach the required size.
 
 ![Hammer_Crusher](https://user-images.githubusercontent.com/105209163/170886204-b3c6d464-8fe5-469a-9e67-4fb709bf525f.jpg)
 
