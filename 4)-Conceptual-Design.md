@@ -80,11 +80,8 @@ The jaw crusher is a workhorse and can commonly be seen as a mobile crushing uni
 
 **Concept 3(By:Sushma):**
 
-## Gyratory Crusher:
+![IMG_20220530_122925](https://user-images.githubusercontent.com/104909849/170937305-7fee50fe-3505-4cf0-860f-98eb9962414d.jpg)
 
-![IMG_20220522_211809](https://user-images.githubusercontent.com/104909849/169706881-cac57390-7601-4cdc-8eea-89a56914e548.jpg)
-
-A gyratory crusher includes a solid cone set on a revolving shaft and placed within a hollow body, which has conical or vertical sloping sides. material is crushed when the crushing surfaces approach each other and the crushed products fall through the discharging opening.
 
 
 **Concept 4(By:ROHIT):**
