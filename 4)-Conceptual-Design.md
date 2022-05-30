@@ -65,6 +65,9 @@ We can make some changes like adding sensors that notice the storage and also ca
 
 ![image](https://user-images.githubusercontent.com/105299035/169690504-71e6d6ef-4651-434d-85a6-9cea2c9065e4.png)
 
+***
+
+
 
 **Concept 2 (BY : NISARGA)**
 
@@ -77,12 +80,19 @@ The jaw crusher is a workhorse and can commonly be seen as a mobile crushing uni
 
 ![220px-Scheme_Jaw_Crusher](https://user-images.githubusercontent.com/105123774/168831132-34683bb8-eb62-4455-99d4-2ff9a8e57484.gif)
 
+***
+
+
 
 
 **Concept 3(By:Sushma):**
 
 ![IMG_20220530_122925](https://user-images.githubusercontent.com/104909849/170937305-7fee50fe-3505-4cf0-860f-98eb9962414d.jpg)
 In this machine paper cup enters through robotic arm. Remote is used to start the machine.cupes are crushed using blades.and finally they get stored in storage box.and LCD display is used to display number of cups.
+
+
+***
+
 
 
 
