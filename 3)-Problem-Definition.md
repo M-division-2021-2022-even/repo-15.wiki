@@ -14,12 +14,12 @@
 |  |   |   |   |   |  
 -- | -- | -- | -- | -- | --
 |Sl no.  | Questions | Answers | Objective | Function | Constraint|
-|1 | Do you need a automatic or non autamatic one? | Automatic | Yes |   |  
+|1 | Do you need a automatic or non automatic one? | Automatic | Yes |   |  
 |2 | what must be the size of the machine? | Compact | Yes |   |  |
-|3 | What must be time limit for machine,due date? | 3 months |   |   | Yes|
+|3 | What must be time limit for machine ,due date? | 3 months |   |   | Yes|
 |4 | What's your budget? | 3000rs--4000rs |   |   | Yes|
 |5 | What's the cup size? | Standard | Yes |   |  |
-|6 | Whats should be the capacity of the machine? | 1 Cup |   |   | Yes|
+|6 | What's should be the dimension of the cup | 9x5x7 cm |   |   | Yes|
 |7 | Do you need an indicator ? | Yes |   | Yes |   
 |8| What should be the weight of the machine? | 2-4kg |   |   | Yes|
 |9 | What kind of cups do you want to crush? | Paper cups |   |   | Yes|
@@ -28,12 +28,10 @@
 |12 | What should be the working period? | Minimum 3 hrs |   |   | Yes|
 |13 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  |
 |14 | Why you need crushing machine? | To crush cups |   | Yes |  |
-|15| Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  |
-|16 | What's the purpose of the machine? | Commercial use | Yes |   |  |
+|15| Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  
+|16|Shape preference for machine?|Cubical|
 
-<!--EndFragment-->
-</body>
-</html>
+
 
 
 
@@ -50,8 +48,6 @@ attempts.
 
 3. Cost of the machine should be less than 4000Rs.
 
-4. Number of cups to be crushed is at least 10 cups per minute
-
 5. Materials to be used must be eco-friendly and lightweight.
 
 6. The machine must be portable and user-friendly.
@@ -67,15 +63,13 @@ stability.
 
  The machine should operate Automatically.
 
-• Crushed cups should be directly dumped in the disposal/storage bin.
+• Automatic machine.
 
 • Shape of the machine should be cubical.
 
-• Machine should be portable.
-
 • Machine should be User-friendly.
 
-• Machine should look aesthetic and should be ecofriendly.
+• Machine should look aesthetic.
 
 • The machine should be semi or completely automatic.
 
@@ -92,16 +86,14 @@ Design a cubical-shaped semi-automatic cup crushing machine which must be portab
 
 • Only cups of dimensions 9cm X 5cm X 7cm (Approx.).
 
-• Dimensions of the machine should be 2ft X 1ft X 1ft
-
 • Weight of the machine is supposed to be the
 4kg.
 
-•Capacity of the machine should have an occupancy of at least 3-4 cups.
-
-• Machine should crush 10 cups in a minute.
+• Machine should work at least for 3 hrs.
 
 • Budget to build the machine is 4000/-Rs.
+* Due date of machine will be 3 months.
+* Capacity of machine should be at least 10 cups.
 
 
 ## Problem Definition Version 1.2
@@ -117,7 +109,7 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 
 •A container should be installed for storing wastes.
 
-•Can be used for both commercial and domestic use.
+•Commercial level working.
  
 • Display the count of cups
 
