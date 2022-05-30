@@ -81,8 +81,6 @@ stability.
 
 • The machine should be semi or completely automatic.
 
-• Battery should have a good life.
-
 • It should be at least splash-proof in design.
 
 
