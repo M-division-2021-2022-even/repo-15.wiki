@@ -6,17 +6,15 @@
 <!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
 
 
-|Sl no. | Functions from User Perspective | Functions from Designer perspective|
+|Sl no. | Functions from Designer Perspective | Functions from User perspective|
 |-------|-------------------------------|-----------------------------------|		
-|1 | Completion alert | LED Indicator|
-|2 | Crushing Process | Roller Crusher|
-|3 | Collection | By conveyor belt|
-|4 | Disposing of cups | By conveyor belt|
-|5 | Crushed cup storage | Storage bin|
-|6 | Starting of machine | By switch|
+|1 | Completion alert | Indicator|
+|2 | Crushing Process | Crusher|
+|3 | Collection | Auto collected|
+|4 | Disposing of cups | TO proper storage|
+|6 | Starting of machine |  |
 |7 | Storage Indicator | Buzzer Indicator|
 |8 | Count of cups | LCD Display|
-|9 | Crush the cups | Crusher will be installed|
 |10 | Can work for both commercial and domestic | Crusher can be used for commercial use|
 
 
