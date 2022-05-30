@@ -67,7 +67,7 @@ stability.
 
 • Shape of the machine should be cubical.
 
-• Machine should be User-friendly.
+• Machine should be User-friendly and portable.
 
 • Machine should look aesthetic.
 
@@ -78,8 +78,7 @@ stability.
 
 
 ## Problem Definition Version 1.1
-Design a cubical-shaped semi-automatic cup crushing machine which must be portable,  and user-friendly. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a container directly after being crushed.
-
+Design a cubical-shaped automatic cup crushing machine which must be user-friendly and portable in design having aesthetic in appearance and able to crush the cups into small size.
 
 
 ## CONSTRAINTS:
@@ -93,17 +92,19 @@ Design a cubical-shaped semi-automatic cup crushing machine which must be portab
 
 • Budget to build the machine is 4000/-Rs.
 * Due date of machine will be 3 months.
-* Capacity of machine should be at least 10 cups.
+* Machine size will be around 3 cubic ft.
+* Reduceable to 70% of original size
+
 
 
 ## Problem Definition Version 1.2
-Design a cubical-shaped automatic cup crushing machine which is portable and user-friendly that crushes the cups of dimensions 9cm X 5cm X 7cm (Approx.).The machine should be of 3 cubic ft in size and its weight should be lesser than 4kg. The capacity of the machine should have an occupancy of at least 3-4 cups and should crush 10 cups in a minute and can work for long time, at least for 3hrs. The cost of the machine should be lesser than 4000/-Rs. The machine should have a modern and aesthetic look. It should be resistant to the common stresses( water and oil resistant, temperature and pressure-resistant)  and eco-friendly too. The battery of the machine should have a good life. The cups should be dumped in a disposal bin directly after being crushed.
+Design a cubical-shaped automatic cup crushing machine which is portable and user-friendly that crushes the cups of dimensions 9cm X 5cm X 7cm (Approx.) and will able to reduce 75% of the original size of cups.The machine should be of 3 cubic ft in size and its weight should be lesser than 4kg. The capacity of the machine should have an occupancy of at least 3-4 cups and can work for long time, at least for 3hrs. The cost of the machine should be lesser than 4000/-Rs. The machine should have  aesthetic look. It should be not affected by splashes of water.
 
 
 
 ***
 ## FUNCTION 
-•It should have an Indicator.
+•It should have an Indicator for storage.
 
 •It should crush/shred cups properly.
 
@@ -112,10 +113,12 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 •Commercial level working.
  
 • Display the count of cups
+* Bin full alert.
+
 
 
 
 ***
 ## **_PROBLEM DEFINITION :_**
 
-Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered with a durable casing. The machine should have a volume of 3 cubic feet and cups should be crushed to 75% of their initial size. The machine should be portable weighing less than 4 kg and less expensive costing less than Rs. 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher and it should not make much noise and consume less power. Efficient storage should be provided for the storage of crushed cups. The machine is provided an indicator to detect the crushed cups. An indicator is provided to the machine to detect the material of the cup.
+Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered  and have a volume of 3 cubic feet and cups should be crushed to 75% of their initial size. The machine should be portable weighing less than 4 kg and less expensive costing less than Rs. 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher. Efficient storage should be provided for the storage of crushed cups. The machine is provided an indicator to detect storage of bin.
