@@ -120,6 +120,8 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 •A container should be installed for storing wastes.
 
 •Can be used for both commercial and domestic use.
+ 
+• Display the count of cups
 
 
 
