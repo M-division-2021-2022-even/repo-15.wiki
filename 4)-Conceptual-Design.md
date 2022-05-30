@@ -20,13 +20,13 @@
 |10 | Can work for both commercial and domestic | Crusher can be used for commercial use|
 
 
-<!--EndFragment-->
-</body>
-</html>
 
 ## FUNCTION TREE :-
 
 ![image](https://user-images.githubusercontent.com/105299035/170880018-097828f9-c7c3-4d35-a7c5-ee32547b8c53.png)
+
+***
+
 
 
 ## MORPHOLOGICAL CHART :-
@@ -97,3 +97,6 @@ In this machine paper cup enters through robotic arm. Remote is used to start th
 This hydraulic system controls the movement of 3 basic circuits. One is the action of the fixed hydraulic locking cylinder, the second is the hydraulic motor that adjusts the gap between the moving and fixed unit . The third is the way of the hydraulic cylinder when the iron is released and cleaned. By this the cups are crushed through this mechanism.
 
 
+
+
+***
