@@ -47,11 +47,8 @@ SL. No. | Subsystem
 
 **Interaction with subsystem 1:**
 
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4
+Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4|
 -- | -- | -- | --
 Spatial |   |   |  
 Data | S | S | S
@@ -59,8 +56,6 @@ Material | S | S | S
 
 
 **Interaction with subsystem 2:**
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
 Subsystem 2 | Subsystem 1 | subsystem 3 | subsystem 4
 -- | -- | -- | --
@@ -68,6 +63,23 @@ Spatial |   |   |  
 Data | S | S | S
 Material | S | S |  
 
-**Interaction with subsystem 2:**
+**Interaction with subsystem 3:**
+
+
+Subsystem 3 | Subsystem 1 | subsystem 2 | Subsystem 4
+-- | -- | -- | --
+Spatial |   |   |  
+Data | S | S | S
+Material | S | S | 
+
+**Interaction with subsystem 4:** 
+
+Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3|
+-- | -- | -- | --
+Spatial |   |   |  
+Data | S | S | S
+Material | S |   |  
+
+
 
 
