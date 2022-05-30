@@ -81,6 +81,7 @@ The jaw crusher is a workhorse and can commonly be seen as a mobile crushing uni
 **Concept 3(By:Sushma):**
 
 ![IMG_20220530_122925](https://user-images.githubusercontent.com/104909849/170937305-7fee50fe-3505-4cf0-860f-98eb9962414d.jpg)
+In this machine paper cup enters through robotic arm. Remote is used to start the machine.cupes are crushed using blades.and finally they get stored in storage box.
 
 
 
