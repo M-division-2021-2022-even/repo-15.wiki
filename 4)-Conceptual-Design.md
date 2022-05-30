@@ -70,7 +70,8 @@ We can make some changes like adding sensors that notice the storage and also ca
 
  JAW CRUSHER
 
-![Schematic-illustration-of-a-jaw-crusher-by-J-Quist](https://user-images.githubusercontent.com/105123774/168831671-852580ba-2d64-4dc3-8263-0741385f7e97.png)
+![image](https://user-images.githubusercontent.com/105123774/170949237-5763e594-1844-404c-8235-10ecf0189c30.png)
+
 
 The jaw crusher is a workhorse and can commonly be seen as a mobile crushing unit. A principal illustration of the crusher is shown in the figure.There are two plates, one fixed and one moving. The moving one is driven by an eccentricity on the shaft, on which the flywheel sits. The rock material is fed in between the two plates and is compressed repeated times as it falls further down into the chamber. The size control is implemented by setting the gap between the two plates at the bottom of the crusher.
 
