@@ -13,23 +13,32 @@
 
 |  |   |   |   |   |  
 -- | -- | -- | -- | -- | --
-|Sl no.  | Questions | Answers | Objective | Function | Constraint|
-|1 | Do you need a automatic or non automatic one? | Automatic | Yes |   |  
-|2 | what must be the size of the machine? | Compact | Yes |   |  |
-|3 | What must be time limit for machine ,due date? | 3 months |   |   | Yes|
-|4 | What's your budget? | 3000rs--4000rs |   |   | Yes|
-|5 | What's the cup size? | Standard | Yes |   |  |
-|6 | What's should be the dimension of the cup | 9x5x7 cm |   |   | Yes|
-|7 | Do you need an indicator ? | Yes |   | Yes |   
-|8| What should be the weight of the machine? | 2-4kg |   |   | Yes|
-|9 | What kind of cups do you want to crush? | Paper cups |   |   | Yes|
-|10 | Which type of machine? | User-friendly | Yes |   |  |
-|11 | What is your color preference? | Aesthetic and good looking | Yes |   |  |
-|12 | What should be the working period? | Minimum 3 hrs |   |   | Yes|
-|13 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  |
-|14 | Why you need crushing machine? | To crush cups |   | Yes |  |
-|15| Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  
-|16|Shape preference for machine?|Cubical|Yes
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
+  | Questions | Answers | Objective | Function | Constraint
+-- | -- | -- | -- | -- | --
+1 | Do you need a automatic or non autamatic one? | Automatic | Yes |   |  
+2 | what must be the size of the machine? | Compact | Yes |   |  
+3 | What must be time limit for machine,due date? | 3 months |   |   | Yes
+4 | What's your budget? | 3000rs--4000rs |   |   | Yes
+5 | What's the cup size? | Standard | Yes |   |  
+6 | Whats should be the capacity of the machine? | 1 Cup |   |   | Yes
+7 | Do you need an indicator to sense cups? | Yes |   | Yes |  
+8 | What should be the weight of the machine? | 2-4kg |   |   | Yes
+9 | What kind of cups do you want to crush? | Paper cups |   |   | Yes
+10 | Which type of machine? | User-friendly | Yes |   |  
+11 | What is your color preference? | Aesthetic and good looking | Yes |   |  
+12 | What should be the working period? | Minimum 3 hrs |   |   | Yes
+13 | Do you want sensitive or splash proof machine? | splash-proof | Yes |   |  
+14 | Why you need crushing machine? | To crush cups |   | Yes |  
+15 | Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  
+16 | What's the purpose of the machine? | Commercial use | Yes |   |  
+17 | What's the size of the machine? | 3 cubic ft. |   |   | Yes
+18 | Will their be indicator for storage bin? | Bin full Buzzer |   | Yes |  
+19 | At what extent do you want to reduce size?                                          70% of original size | Yes
+
 
 
 
