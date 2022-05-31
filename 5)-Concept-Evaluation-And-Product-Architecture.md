@@ -40,10 +40,9 @@ By studying and analyzing the pugh chart we can clearly select design 1 has our 
 
 SL. No. | Subsystem
 -- | --
-1 | Pass the cup
-2 | Start the crusher
-3 | Count the number of cups
-4 | Indication
+1 | User Input
+2 | Processing Unit
+3 | Indicating Unit
 
 ![image](https://user-images.githubusercontent.com/105299035/170954462-1c804d4c-4140-4dbd-b3ca-f7cb2325db63.png)
 
@@ -74,15 +73,4 @@ Subsystem 3 | Subsystem 1 | subsystem 2 | Subsystem 4
 Spatial |   |   |  
 Data | S | S | S
 Material | S | S | 
-
-**Interaction with subsystem 4:** 
-
-Subsystem 4 | Subsystem 1 | Subsystem 2 | Subsystem 3|
--- | -- | -- | --
-Spatial |   |   |  
-Data | S | S | S
-Material | S |   |  
-
-
-
 
