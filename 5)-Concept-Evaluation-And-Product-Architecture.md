@@ -2,27 +2,34 @@
 
 
 
+
 Objectives | Weights
 -- | --
-Safety | 5
-Ease of use | 3
-Portability | 2
-Use of standard parts | 3
-Cost | 1
+Automatic | 5
+Compact | 3
+User friendly | 3
+Aesthetic | 1
+Splash-proof | 1
+  |  
 
 
 ## PUGH Chart
 
+<html>
+<body>
+<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
+
 Design Objectives | Weights | Design 1 | Design 2 | Design 3 | Design 4
 -- | -- | -- | -- | -- | --
-Safety | 5 |   | "+" | "-" | "+"
-Ease of use | 3 |   | -- | "+" | --
-Portability | 2 |   | - | "--" | -
-Use of standard parts | 3 |   | "+" | "+" | -
-Cost | 1 |   | -- | "--" | "+"
-Score(+) |   |   | 8 | 6 | 6
-Score (-) |   |   | 10 | 11 | 11
-Total |   | 0 | -2 | -5 | -5
+Automatic | 4 | DATUM | "+" | "+" |  
+Compact | 2 | DATUM | "+" | "+" |  
+User friendly | 3 | DATUM | -- | "--" |  
+Aesthetic | 1 | DATUM | -- | "-" |  
+Splash-proof | 1 | DATUM | -- | "--" |  
+Score(+) |   |   | 6 | 6 |  
+Score (-) |   |   | 10 | 9 |  
+Total |   | 0 | -4 | -3 |  
+
 
 ## PRODUCT ARCHITECTURE / SELECTED DESIGN :-
 
@@ -50,27 +57,33 @@ SL. No. | Subsystem
 **Interaction with subsystem 1:**
 
 
-Subsystem 1 | Subsystem 2 | Subsystem 3 | Subsystem 4|
--- | -- | -- | --
-Spatial |   |   |  
-Data | S | S | S
-Material | S | S | S
+
+Subsystem 1 | Subsystem 2 | Subsystem 3
+-- | -- | --
+Spatial | NO | NO
+Data | YES | YES
+Material | YES | YES
 
 
 **Interaction with subsystem 2:**
 
-Subsystem 2 | Subsystem 1 | subsystem 3 | subsystem 4
--- | -- | -- | --
-Spatial |   |   |  
-Data | S | S | S
-Material | S | S |  
+
+
+
+Subsystem 2 | Subsystem 1 | subsystem 3
+-- | -- | --
+Spatial | NO | NO
+Data | YES | YES
+Material | YES | YES
+
 
 **Interaction with subsystem 3:**
 
 
-Subsystem 3 | Subsystem 1 | subsystem 2 | Subsystem 4
--- | -- | -- | --
-Spatial |   |   |  
-Data | S | S | S
-Material | S | S | 
+
+Subsystem 3 | Subsystem 1 | subsystem 2
+-- | -- | --
+Spatial | NO | NO
+Data | YES | YES
+Material | YES | YES
 
