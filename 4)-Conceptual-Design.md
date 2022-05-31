@@ -10,12 +10,12 @@
 |-------|-------------------------------|-----------------------------------|		
 |1 | Completion alert | Indicator|
 |2 | Crushing Process | Crusher|
-|3 | Collection | Auto collected|
-|4 | Disposing of cups | TO proper storage|
+|3 | Collection |  |
+|4 | Disposing of cups | Proper storage of crushed cups|
 |6 | Starting of machine |  |
-|7 | Storage Indicator | Buzzer Indicator|
-|8 | Count of cups | LCD Display|
-|10 | Can work for both commercial and domestic | Crusher can be used for commercial use|
+|7 | Storage Indicator |  |
+|8 | Count of cups | |
+|10 | Can work for both commercial and domestic | |
 
 
 
