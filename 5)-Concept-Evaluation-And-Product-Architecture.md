@@ -44,7 +44,7 @@ SL. No. | Subsystem
 2 | Processing Unit
 3 | Indicating Unit
 
-![image](https://user-images.githubusercontent.com/105299035/170954462-1c804d4c-4140-4dbd-b3ca-f7cb2325db63.png)
+![image](https://user-images.githubusercontent.com/105299035/171185995-a46dd526-2350-45e8-a65f-85dd19a293f7.png)
 
 
 **Interaction with subsystem 1:**
