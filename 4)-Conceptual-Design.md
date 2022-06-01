@@ -87,7 +87,6 @@ https://www.youtube.com/watch?v=3np_Ipw3R-A
 
 
 **Concept 3(By:Sushma):**
-![IMG_20220531_210821](https://user-images.githubusercontent.com/104909849/171229980-dc47624d-fcdc-4d37-86fc-98ad060017ce.jpg)
 
 In this machine paper cup enters through robotic arm. Remote is used to start the machine.cupes are crushed using blades.and finally they get stored in storage box and LCD display is used to display number of cups.
 
