@@ -52,16 +52,13 @@
 
 1. Weight of the machine must be lightweight and easy to handle.
 
-2. The machine should work fine for up to 15-20
-attempts.
+2. Cost of the machine should be less than 4000Rs.
 
-3. Cost of the machine should be less than 4000Rs.
+3. Materials to be used must be eco-friendly and lightweight.
 
-5. Materials to be used must be eco-friendly and lightweight.
+4. The machine must be portable and user-friendly.
 
-6. The machine must be portable and user-friendly.
-
-7. Shape of the machine must be cubical for its
+5. Shape of the machine must be cubical for its
 stability.
 
 ***
@@ -92,7 +89,7 @@ Design a cubical-shaped automatic cup crushing machine which must be user-friend
 
 ## CONSTRAINTS:
 
-•only cups of standard size
+•only cups of standard size are crushed
 
 • Weight of the machine is supposed to be the
 4kg.
