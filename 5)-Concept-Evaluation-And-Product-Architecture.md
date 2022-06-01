@@ -60,7 +60,7 @@ SL. No. | Subsystem
 
 Subsystem 1 | Subsystem 2 | Subsystem 3
 -- | -- | --
-Spatial | NO | NO
+Spatial | YES | NO
 Data | YES | YES
 Material | YES | YES
 
@@ -72,7 +72,7 @@ Material | YES | YES
 
 Subsystem 2 | Subsystem 1 | subsystem 3
 -- | -- | --
-Spatial | NO | NO
+Spatial | YES | NO
 Data | YES | YES
 Material | YES | YES
 
@@ -85,5 +85,5 @@ Subsystem 3 | Subsystem 1 | subsystem 2
 -- | -- | --
 Spatial | NO | NO
 Data | YES | YES
-Material | YES | YES
+Material | NO  | YES
 
