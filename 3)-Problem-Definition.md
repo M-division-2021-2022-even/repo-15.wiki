@@ -28,7 +28,7 @@
 16 | What's the purpose of the machine? | Commercial use | Yes |   |  
 17 | What's the size of the machine? | 3 cubic ft. |   |   | Yes
 18 | Will their be indicator for storage bin? | Bin full Buzzer |   | Yes |  
-19 | At what extent do you want to reduce size?                                          70% of original size | Yes
+19 | At what extent do you want to reduce size?       |                                 Approx 70% of original size ||| Yes
 
 
 
