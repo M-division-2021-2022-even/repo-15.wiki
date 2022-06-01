@@ -92,7 +92,7 @@ Design a cubical-shaped automatic cup crushing machine which must be user-friend
 
 ## CONSTRAINTS:
 
-• Only cups of dimensions 9cm X 5cm X 7cm (Approx.).
+•only cups of standard size
 
 • Weight of the machine is supposed to be the
 4kg.
@@ -102,7 +102,7 @@ Design a cubical-shaped automatic cup crushing machine which must be user-friend
 • Budget to build the machine is 4000/-Rs.
 * Due date of machine will be 3 months.
 * Machine size will be around 3 cubic ft.
-* Reduceable to 70% of original size
+* Reduceable to 75% of original size
 
 
 
@@ -130,4 +130,4 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 ***
 ## **_PROBLEM DEFINITION :_**
 
-Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered  and have a volume of 3 cubic feet and cups should be crushed to 70% of their initial size. The machine should be portable weighing less than 4 kg and should  cost less than Rs 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher. Efficient storage should be provided for the storage of crushed cups. The machine is provided an indicator to detect storage of bin.
+Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered  and have a volume of 3 cubic feet and cups should be crushed to 70% of their initial size. The machine should be portable weighing less than 4 kg and should cost less than Rs 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher. Efficient storage should be provided for the storage of crushed cups. The machine is provided an indicator to detect storage of bin.
