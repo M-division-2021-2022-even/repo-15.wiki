@@ -45,12 +45,11 @@
 
 2. Cost of the machine should be less than 4000Rs.
 
-3. Materials to be used must be eco-friendly and lightweight.
+3. Materials to be used must be safe and easy to handle.
 
 4. The machine must be portable and user-friendly.
 
-5. Shape of the machine must be cubical for its
-stability.
+5.Machine should be safe to use.
 
 ***
 
@@ -58,19 +57,19 @@ stability.
 
 ## OBJECTIVES:
 
- The machine should operate Automatically.
+ 
 
 • Automatic machine.
 
-• Shape of the machine should be cubical.
+• Cubical Shape
 
-• Machine should be User-friendly and portable.
+• User-friendly and portable.
 
-• Machine should look aesthetic.
+• Aesthetic in design.
 
-• The machine should be semi or completely automatic.
 
-• It should be at least splash-proof in design.
+•Compact.
+• Splash-proof in design.
 
 
 
@@ -80,14 +79,12 @@ Design a cubical-shaped automatic cup crushing machine which must be user-friend
 
 ## CONSTRAINTS:
 
-•only cups of standard size are crushed
+•Standard Size 
 
-• Weight of the machine is supposed to be the
-4kg.
+•Weight-4kg.
+• Weights about 4Kg
 
-• Machine should work at least for 3 hrs.
-
-• Budget to build the machine is 4000/-Rs.
+• Budget of machine is 4000/-Rs.
 * Due date of machine will be 3 months.
 * Machine size will be around 3 cubic ft.
 * Reduceable to 75% of original size
@@ -101,11 +98,11 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 
 ***
 ## FUNCTION 
-•It should have an Indicator for storage.
+•Indicator for storage.
 
-•It should crush/shred cups properly.
+•Crush/shred cups properly.
 
-•A container should be installed for storing wastes.
+•Container for storing wastes.
 
 •Commercial level working.
  
