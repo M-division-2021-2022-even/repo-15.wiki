@@ -76,7 +76,7 @@ We can make some changes like adding sensors that notice the storage and also ca
 
 
 The jaw crusher is a workhorse and can commonly be seen as a mobile crushing unit. A principal illustration of the crusher is shown in the figure.There are two plates, one fixed and one moving. The moving one is driven by an eccentricity on the shaft, on which the flywheel sits. The rock material is fed in between the two plates and is compressed repeated times as it falls further down into the chamber. The size control is implemented by setting the gap between the two plates at the bottom of the crusher.
-
+The single-toggle crusher is also known as an overhead eccentric for its eccentric shaft is up above compared to the Dodge which has its shaft below/under. Here, the eccentric is integrated into the “swing” jaw plate that’s moving up/down as the flywheel rotated by the motor.  A single-toggle pivots at the base of the swing plate which is causing the jaw’s arc-like motion.  The rock pinching resulting from its flowing/passing between a fixed and a swing moveable plate causes the ore to crush as it is “between a rock and a hard place”
 https://www.youtube.com/watch?v=3np_Ipw3R-A
 
 ![220px-Scheme_Jaw_Crusher](https://user-images.githubusercontent.com/105123774/168831132-34683bb8-eb62-4455-99d4-2ff9a8e57484.gif)
