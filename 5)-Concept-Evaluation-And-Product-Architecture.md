@@ -62,7 +62,7 @@ Subsystem 1 | Subsystem 2 | Subsystem 3
 -- | -- | --
 Spatial | YES | NO
 Data | YES | YES
-Material | YES | YES
+Material | YES | NO
 
 
 **Interaction with subsystem 2:**
@@ -74,7 +74,7 @@ Subsystem 2 | Subsystem 1 | subsystem 3
 -- | -- | --
 Spatial | YES | NO
 Data | YES | YES
-Material | YES | YES
+Material | YES | NO
 
 
 **Interaction with subsystem 3:**
