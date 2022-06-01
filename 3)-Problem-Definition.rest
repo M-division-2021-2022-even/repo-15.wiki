@@ -7,15 +7,6 @@
 
 
 ***
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}-->
-
-|  |   |   |   |   |  
--- | -- | -- | -- | -- | --
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #ccc;}br {mso-data-placement:same-cell;}--></style>
 
   | Questions | Answers | Objective | Function | Constraint
 -- | -- | -- | -- | -- | --
@@ -24,7 +15,7 @@
 3 | What must be time limit for machine,due date? | 3 months |   |   | Yes
 4 | What's your budget? | 3000rs--4000rs |   |   | Yes
 5 | What's the cup size? | Standard | Yes |   |  
-6 | Whats should be the capacity of the machine? | 1 Cup |   |   | Yes
+6 | What's should be the capacity of the machine? | 1 Cup |   |   | Yes
 7 | Do you need an indicator to sense cups? | Yes |   | Yes |  
 8 | What should be the weight of the machine? | 2-4kg |   |   | Yes
 9 | What kind of cups do you want to crush? | Paper cups |   |   | Yes
