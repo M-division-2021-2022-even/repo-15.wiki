@@ -94,6 +94,9 @@ In this machine paper cup enters through robotic arm. Remote is used to start th
 
 ***
 
-**Concept-4**
+**Concept-4 (BY:ROHIT.A.K)**
+![IMG20220605215021](https://user-images.githubusercontent.com/105209163/172110726-f55b5f9f-6bc0-40f7-be5b-16f1495de0a6.jpg)
+
+ The secondary crushers are designated as Standard cone crushers having stepped liners and tertiary Short Head cone crushers, which have smoother crushing faces and steeper cone angles of the breaking head. The approximate distance of the annular space at the discharge end designates the size of the cone crushers.To prevent damage to the crushing surfaces, the concave or shell of the crushers is held in place by strong springs or hydraulics which yield to permit uncrushable tramp material to pass through.
 
 
