@@ -1,0 +1,28 @@
+# Subsystem-1:-
+ 
+## Input Funnel :
+
+
+## Flow chart for subsystem-1:
+
+## BILL OF MATERIALS (SUBSYSTEM 1):
+
+
+## SUBSYSTEM 2:-
+
+
+## ROLLER MECHANISM :
+
+
+## CIRCUIT DAIGRAM OF SUBSYSTEM 2:-
+
+## FLOWCHART OF SUBSYSTEM 2:-
+
+## COST OF MATERIALS FOR SUBSYSTEM 2:
+
+## SUBSYSTEM 3:-
+
+## BILL OF MATERIALS (SUBSYSTEM 3):
+
+## CIRCUIT DIAGRAM OF SUBSYSTEM 3:
+
