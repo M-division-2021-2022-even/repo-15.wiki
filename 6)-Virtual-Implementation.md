@@ -67,9 +67,9 @@ td
 SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | Arduino Mega 2560 | Electronic Component | Input from IR sensor | 1 | 1850
-2 | IR Sensor |   | Electronic Component | Count number of cups | 1 | 100
-3 | Wires |   | Aluminium | Making connections | 15 | 80
-4 | Total amount | -- |   | -- |   |   | 2030
+2 | IR Sensor |  Electronic Component | Count number of cups | 1 | 100
+3 | Wires |   #  Aluminium | Making connections | 15 | 80
+4 | Total amount | -- |    -- |     | 2030
 
 
 
