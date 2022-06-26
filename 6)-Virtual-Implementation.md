@@ -49,7 +49,9 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | Switch | Electronic Component | To control power input | 2 | 100
 2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 3 | DC Motor | Alluminium | To run roller | 2 | 360
-  | Total amount | -- |    -- |   --  | -- | 860
+4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
+ 
+  | Total amount | -- |    -- |   --  | -- | 1060
 
 
 ## Circuit Diagram(SUBSYSTEM 2) :
