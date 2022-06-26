@@ -2,6 +2,9 @@
  
 ## Input Funnel :
 
+![image](https://user-images.githubusercontent.com/105299035/175801864-66b516f9-3fae-4cc1-a339-e141946a25cd.png)
+
+
 ## BILL OF MATERIALS (SUBSYSTEM 1):
 
 SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
@@ -25,6 +28,8 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 ## ROLLER MECHANISM :
+![image](https://user-images.githubusercontent.com/105299035/175801921-292733a7-1576-4569-b1b2-7a5fa212ed59.png)
+
 
 
 
@@ -54,9 +59,9 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 2 | Switch | Electronic Component | To control power input | 2 | 100
 3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 4 | Buzzer | Electronic Component | For indicating | 1 | 100
-  |   |   |   |   |  
+  
 5 | DC Motor | Aluminium | To run roller | 3 | 540
-  |   |   |   |   |  
+  
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
 
