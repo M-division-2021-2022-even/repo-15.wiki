@@ -53,7 +53,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 ## Circuit Diagram(SUBSYSTEM 2) :
-![image](https://user-images.githubusercontent.com/105299035/175810875-6c1798fe-067d-47a6-b23c-90a5469945cc.png)
+![image](https://user-images.githubusercontent.com/105299035/175811682-3e62731f-f425-405f-85bf-7cdf61214321.png)
 
 
 
@@ -80,7 +80,7 @@ SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 ## Circuit Diagram(SUBSYSTEM 3) :
 
-![image](https://user-images.githubusercontent.com/105299035/175811043-d03d1107-6645-45af-8c70-c1873d44fac0.png)
+![image](https://user-images.githubusercontent.com/105299035/175811631-04e6de07-a289-425c-810c-2299559dc8c7.png)
 
 
 
@@ -105,7 +105,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 ## FINAL CIRCUIT DIAGRAM :
 
-![image](https://user-images.githubusercontent.com/105299035/175801361-0eb3f5f0-92cf-47e1-9766-32fe5d42d0c8.png)
+![image](https://user-images.githubusercontent.com/105299035/175811748-0e6745a6-2372-4985-8cd7-5f3cf3714444.png)
 
 ***
 
