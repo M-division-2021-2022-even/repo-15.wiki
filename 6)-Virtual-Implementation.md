@@ -77,3 +77,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ![image](https://user-images.githubusercontent.com/105299035/175801705-850f67ff-f0ac-4a38-b998-5b09b4f12f9a.png)
 
 
+
+
+## FLOWCHART
+![Flowchart](https://user-images.githubusercontent.com/105123774/175808794-0e6ca916-2612-4b2c-9b94-d27a40c4b175.png)
