@@ -39,10 +39,9 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
-1 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
-2 | Switch | Electronic Component | To control power input | 2 | 100
-3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
-4 | DC Motor | Alluminium | To run roller | 2 | 360
+1 | Switch | Electronic Component | To control power input | 2 | 100
+2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
+3 | DC Motor | Alluminium | To run roller | 2 | 360
 
 
 
