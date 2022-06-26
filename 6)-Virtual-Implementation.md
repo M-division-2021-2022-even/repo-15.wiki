@@ -59,9 +59,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 2 | Switch | Electronic Component | To control power input | 2 | 100
 3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 4 | Buzzer | Electronic Component | For indicating | 1 | 100
-  
 5 | DC Motor | Aluminium | To run roller | 3 | 540
-  
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
 
