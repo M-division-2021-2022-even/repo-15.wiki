@@ -2,9 +2,6 @@
  
 ## Input Funnel :
 
-
-## Flow chart for subsystem-1:
-
 ## BILL OF MATERIALS (SUBSYSTEM 1):
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
@@ -73,10 +70,6 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 
-</body>
-
-</html>
-
 
 
 ## SUBSYSTEM 2:-
@@ -85,15 +78,13 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ## ROLLER MECHANISM :
 
 
-## CIRCUIT DAIGRAM OF SUBSYSTEM 2:-
 
-## FLOWCHART OF SUBSYSTEM 2:-
-
-## COST OF MATERIALS FOR SUBSYSTEM 2:
+## BILL OF MATERIALS FOR SUBSYSTEM 2:
 
 ## SUBSYSTEM 3:-
 
 ## BILL OF MATERIALS (SUBSYSTEM 3):
 
-## CIRCUIT DIAGRAM OF SUBSYSTEM 3:
+## FINAL CIRCUIT DIAGRAM :
+## ASSEMBLED 3-D MODEL :
 
