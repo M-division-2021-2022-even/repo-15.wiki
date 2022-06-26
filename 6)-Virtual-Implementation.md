@@ -1,8 +1,14 @@
 # Subsystem-1:-
- 
+**3-D Models :**
 ## Input Funnel :
 
 ![image](https://user-images.githubusercontent.com/105299035/175801864-66b516f9-3fae-4cc1-a339-e141946a25cd.png)
+
+## Conveyor Belt :
+![image](https://user-images.githubusercontent.com/105299035/175810507-14c5230e-bca5-47d1-9fd2-f21f56092e2d.png)
+
+## Circuit Diagram(SUBSYSTEM 1) :
+![image](https://user-images.githubusercontent.com/105299035/175810818-79324d3c-296e-4d77-a4c2-6d011d7d9b9f.png)
 
 
 ## BILL OF MATERIALS (SUBSYSTEM 1):
@@ -17,6 +23,8 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
   | Total amount | -- |    -- |   --  | --|  2660
 
 
+
+***
 
 
 
@@ -44,8 +52,12 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
   | Total amount | -- |    -- |   --  | -- | 860
 
 
+## Circuit Diagram(SUBSYSTEM 2) :
+![image](https://user-images.githubusercontent.com/105299035/175810875-6c1798fe-067d-47a6-b23c-90a5469945cc.png)
 
 
+
+***
 
 ## SUBSYSTEM 3:-
 ## Indicating Unit:
@@ -61,6 +73,10 @@ SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 2 | Buzzer | Electronic componenet| Indicate when bin is full | 8 | 400
 3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
   | Total amount | -- |    -- |   --  | -- | 600
+
+## Circuit Diagram(SUBSYSTEM 3) :
+
+![image](https://user-images.githubusercontent.com/105299035/175811043-d03d1107-6645-45af-8c70-c1873d44fac0.png)
 
 
 
@@ -81,9 +97,13 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 
+***
+
 ## FINAL CIRCUIT DIAGRAM :
 
 ![image](https://user-images.githubusercontent.com/105299035/175801361-0eb3f5f0-92cf-47e1-9766-32fe5d42d0c8.png)
+
+***
 
 ## ASSEMBLED 3-D MODEL :
 
@@ -93,6 +113,12 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 
+***
+
 
 ## FLOWCHART
 ![Flowchart](https://user-images.githubusercontent.com/105123774/175808794-0e6ca916-2612-4b2c-9b94-d27a40c4b175.png)
+
+***
+
+***
