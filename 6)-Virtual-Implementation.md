@@ -3,70 +3,19 @@
 ## Input Funnel :
 
 ## BILL OF MATERIALS (SUBSYSTEM 1):
-<html xmlns:v="urn:schemas-microsoft-com:vml"
-xmlns:o="urn:schemas-microsoft-com:office:office"
-xmlns:x="urn:schemas-microsoft-com:office:excel"
-xmlns="http://www.w3.org/TR/REC-html40">
-
-<head>
-
-<meta name=ProgId content=Excel.Sheet>
-<meta name=Generator content="Microsoft Excel 15">
-<link id=Main-File rel=Main-File
-href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
-<link rel=File-List
-href="file:///C:/Users/Lenovo/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
-<style>
-<!--table
-	{mso-displayed-decimal-separator:"\.";
-	mso-displayed-thousand-separator:"\,";}
-@page
-	{margin:.75in .7in .75in .7in;
-	mso-header-margin:.3in;
-	mso-footer-margin:.3in;}
-tr
-	{mso-height-source:auto;}
-col
-	{mso-width-source:auto;}
-br
-	{mso-data-placement:same-cell;}
-td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
-	mso-ignore:padding;
-	color:black;
-	font-size:11.0pt;
-	font-weight:400;
-	font-style:normal;
-	text-decoration:none;
-	font-family:Calibri, sans-serif;
-	mso-font-charset:0;
-	mso-number-format:General;
-	text-align:general;
-	vertical-align:bottom;
-	border:none;
-	mso-background-source:auto;
-	mso-pattern:auto;
-	mso-protection:locked visible;
-	white-space:nowrap;
-	mso-rotate:0;}
-.xl65
-	{font-size:10.0pt;}
--->
-</style>
-</head>
-
-<body link="#0563C1" vlink="#954F72">
-
-
 
 SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | Arduino Mega 2560 | Electronic Component | Input from IR sensor | 1 | 1850
 2 | IR Sensor |  Electronic Component | Count number of cups | 1 | 100
-3 | Wires |   #  Aluminium | Making connections | 15 | 80
-4 | Total amount | -- |    -- |     | 2030
+3 | Wires |    Aluminium | Making connections | 15 | 80
+4 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
+5 | Roller | Plastic | To move belt | 2 | 100
+6 | DC Motor | Aluminium | To run roller | 1 | 360
+7 | Total amount | -- |    -- |   --  | 2760
+
+
+
 
 
 
@@ -81,10 +30,47 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 ## BILL OF MATERIALS FOR SUBSYSTEM 2:
 
+
+
+SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
+-- | -- | -- | -- | -- | --
+1 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
+2 | Switch | Electronic Component | To control power input | 2 | 100
+3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
+4 | DC Motor | Alluminium | To run roller | 2 | 360
+
+
+
+
 ## SUBSYSTEM 3:-
 
 ## BILL OF MATERIALS (SUBSYSTEM 3):
 
+
+## FINAL BILL OF MATERIAL :
+SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
+-- | -- | -- | -- | -- | --
+1 | IR Sensor | Electronic Component | To sense cups | 1 | 100
+2 | Switch | Electronic Component | To control power input | 2 | 100
+3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
+4 | Buzzer | Electronic Component | For indicating | 1 | 100
+  |   |   |   |   |  
+5 | DC Motor | Aluminium | To run roller | 3 | 540
+  |   |   |   |   |  
+6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
+7 | Roller | Plastic | To move belt | 2 | 100
+
+
+
+
 ## FINAL CIRCUIT DIAGRAM :
+
+![image](https://user-images.githubusercontent.com/105299035/175801361-0eb3f5f0-92cf-47e1-9766-32fe5d42d0c8.png)
+
 ## ASSEMBLED 3-D MODEL :
+
+**1** ![image](https://user-images.githubusercontent.com/105299035/175801641-970e3a3e-6a90-4b38-a869-5ad65be429bd.png)
+**2** 
+![image](https://user-images.githubusercontent.com/105299035/175801705-850f67ff-f0ac-4a38-b998-5b09b4f12f9a.png)
+
 
