@@ -62,8 +62,12 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ## SUBSYSTEM 3:-
 ## Indicating Unit:
 
+## IR Sensor :
+
 ![image](https://user-images.githubusercontent.com/105299035/175809847-f50c45f4-c3be-4eb8-b04e-103f14783632.png)
 
+## Buzzer :
+![image](https://user-images.githubusercontent.com/105299035/175811536-facaae83-6ef5-4c77-a5a9-10ee5341ac57.png)
 
 ## BILL OF MATERIALS (SUBSYSTEM 3):
 
