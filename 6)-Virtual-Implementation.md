@@ -14,7 +14,7 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 3 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
 4 | Roller | Plastic | To move belt | 2 | 100
 5 | DC Motor | Aluminium | To run roller | 1 | 360
-  | Total amount | -- |    -- |   --  | 2660
+  | Total amount | -- |    -- |   --  | --|  2660
 
 
 
@@ -41,7 +41,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | Switch | Electronic Component | To control power input | 2 | 100
 2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 3 | DC Motor | Alluminium | To run roller | 2 | 360
-  | Total amount | -- |    -- |   --  | 860
+  | Total amount | -- |    -- |   --  | -- | 860
 
 
 
@@ -57,7 +57,7 @@ SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | IR sensor | Electronic Component |Sense the cups | 1 | 100
 2 | Buzzer | Electronic componenet| Indicate when bin is full | 8 | 400
 3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
-  | Total amount | -- |    -- |   --  | 600
+  | Total amount | -- |    -- |   --  | -- | 600
 
 
 
@@ -73,7 +73,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 5 | DC Motor | Aluminium | To run roller | 3 | 540
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
-  | Total amount | -- |    -- |   --  | 3120
+  | Total amount | -- |    -- |   --  | -- | 3120
 
 
 
