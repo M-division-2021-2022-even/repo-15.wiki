@@ -1,12 +1,19 @@
 ## Motor Sizing Calculatin:
 ### Required formulae:
-    F=M*mu
-        where F:force
-        M:mass
-        Mu=Coefficient of friction(rubber with rubber)
-     T=F*D*factor of safety
-    where T:torque
-        D:perpendicular distance
+F=M*mu
+ 
+where  F : force
+
+  M : mass
+
+  Mu = Coefficient of friction(rubber with rubber)
+
+  T = F * D * Factor of safety
+
+  where T : torque
+
+  D : perpendicular distance
+
 ### Required information:
 <html>
 <body>
@@ -67,7 +74,7 @@ Mu=1.16
 
 =0.3248 kg
 
-   T=F*D*factor of safety
+   T = F * D * Factor of safety
 =0.3248 * 3.35 * 1.5
 
 =1.0881 * 1.5
