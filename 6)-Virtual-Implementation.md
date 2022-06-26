@@ -10,12 +10,11 @@
 SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | Arduino Mega 2560 | Electronic Component | Input from IR sensor | 1 | 1850
-2 | IR Sensor |  Electronic Component | Count number of cups | 1 | 100
-3 | Wires |    Aluminium | Making connections | 15 | 80
-4 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
-5 | Roller | Plastic | To move belt | 2 | 100
-6 | DC Motor | Aluminium | To run roller | 1 | 360
-7 | Total amount | -- |    -- |   --  | 2760
+2 | Wires |    Aluminium | Making connections | 15 | 80
+3 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
+4 | Roller | Plastic | To move belt | 2 | 100
+5 | DC Motor | Aluminium | To run roller | 1 | 360
+  | Total amount | -- |    -- |   --  | 2660
 
 
 
@@ -42,25 +41,39 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | Switch | Electronic Component | To control power input | 2 | 100
 2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 3 | DC Motor | Alluminium | To run roller | 2 | 360
+  | Total amount | -- |    -- |   --  | 860
+
 
 
 
 
 ## SUBSYSTEM 3:-
+## Indicating Unit:
 
 ## BILL OF MATERIALS (SUBSYSTEM 3):
+
+SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
+-- | -- | -- | -- | -- | --
+1 | IR sensor | Electronic Component |Sense the cups | 1 | 100
+2 | Buzzer | Electronic componenet| Indicate when bin is full | 8 | 400
+3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
+  | Total amount | -- |    -- |   --  | 600
+
+
+
 
 
 ## FINAL BILL OF MATERIAL :
 SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
-1 | IR Sensor | Electronic Component | To sense cups | 1 | 100
+1 | IR Sensor | Electronic Component | To sense cups | 2 | 200
 2 | Switch | Electronic Component | To control power input | 2 | 100
 3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
-4 | Buzzer | Electronic Component | For indicating | 1 | 100
+4 | Buzzer | Electronic Component | Indicate when bin is full | 1 | 100
 5 | DC Motor | Aluminium | To run roller | 3 | 540
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
+  | Total amount | -- |    -- |   --  | 3120
 
 
 
