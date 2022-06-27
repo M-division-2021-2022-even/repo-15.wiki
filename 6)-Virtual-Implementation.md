@@ -52,7 +52,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 5|Breadboard|Electronic component|To make the connection|1|100|
  
-  | Total amount | -- |    -- |   --  | -- | 1260
+6 | Total amount | -- |    -- |   --  | 1260
 
 
 ## Circuit Diagram(SUBSYSTEM 2) :
@@ -99,6 +99,10 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 5 | DC Motor | Aluminium | To run roller | 3 | 540
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
+8 | Arduino Mega 2560 | Electronic Component | Input from IR sensor | 1 | 1850
+9 | Wires |    Aluminium | Making connections | 15 | 80
+10| LCD Display | Electronic component| To display count of crushed cups| 1 |200
+11|Breadboard|Electronic component|To make the connection|1|100|
   | Total amount | -- |    -- |   --  | -- | 3120
 
 
