@@ -54,7 +54,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 5|Breadboard|Electronic component|To make the connection|1|100|
 6 |Relay|Electronic component|For motor working |2|300
- | Total amount | -- |    -- |   --  | 1460
+ | Total amount | -- |    -- |   -- | | 1460
 
 
 ## Circuit Diagram(SUBSYSTEM 2) :
