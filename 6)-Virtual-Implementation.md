@@ -76,7 +76,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | IR sensor | Electronic Component |Sense the cups | 1 | 100
-2 | Buzzer | Electronic componenet| Indicate when bin is full | 8 | 400
+2 | Buzzer | Electronic componenet| Indicate when bin is full | 1 | 100
 3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
   | Total amount | -- |    -- |   --  | -- | 600
 
@@ -102,7 +102,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 9 | Wires |    Aluminium | Making connections | 15 | 80
 10| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 11|Breadboard|Electronic component|To make the connection|1|100|
-  | Total amount | -- |    -- |   --  | -- | 4240
+  | Total amount | -- |    -- |   --  | -- |3940
 
 
 
