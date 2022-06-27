@@ -135,6 +135,9 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ## ASSEMBLED 3-D MODEL :
 
 **1** ![image](https://user-images.githubusercontent.com/105299035/175801641-970e3a3e-6a90-4b38-a869-5ad65be429bd.png)
+
+***
+
 **2** 
 ![image](https://user-images.githubusercontent.com/105299035/175801705-850f67ff-f0ac-4a38-b998-5b09b4f12f9a.png)
 
