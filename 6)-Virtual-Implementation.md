@@ -50,6 +50,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 3 | DC Motor | Alluminium | To run roller | 2 | 360
 4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
+5|Breadboard| | |2|200|
  
   | Total amount | -- |    -- |   --  | -- | 1060
 
