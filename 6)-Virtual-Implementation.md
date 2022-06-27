@@ -10,6 +10,9 @@
 ## Circuit Diagram(SUBSYSTEM 1) :
 ![image](https://user-images.githubusercontent.com/105299035/175810818-79324d3c-296e-4d77-a4c2-6d011d7d9b9f.png)
 
+FLOWCHART
+
+![Screenshot (12)](https://user-images.githubusercontent.com/105123774/175899051-7c374478-f90b-42ac-a82c-b13ac0c85513.png)
 
 ## BILL OF MATERIALS (SUBSYSTEM 1):
 
@@ -57,7 +60,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
  | Total amount | -- |    -- |   -- | | 1460
 
 ## FLOWCHART (subsystem 1):
-![Screenshot (12)](https://user-images.githubusercontent.com/105123774/175899051-7c374478-f90b-42ac-a82c-b13ac0c85513.png)
+![Flowchart (1)](https://user-images.githubusercontent.com/105123774/175902287-61f6ccb2-554a-49a1-85da-ba06c0dda9ca.jpg)
 
 ## Circuit Diagram(SUBSYSTEM 2) :
 ![image](https://user-images.githubusercontent.com/105299035/175811682-3e62731f-f425-405f-85bf-7cdf61214321.png)
