@@ -19,8 +19,8 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 2 | Wires |    Aluminium | Making connections | 15 | 80
 3 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
 4 | Roller | Plastic | To move belt | 2 | 100
-5 | DC Motor | Aluminium | To run roller | 1 | 360
-  | Total amount | -- |    -- |   --  | --|  2660
+5 | DC Motor | Aluminium | To run roller | 1 | 180
+  | Total amount | -- |    -- |   --  | --|  2480
 
 
 
@@ -102,7 +102,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 9 | Wires |    Aluminium | Making connections | 15 | 80
 10| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 11|Breadboard|Electronic component|To make the connection|1|100|
-  | Total amount | -- |    -- |   --  | -- | 4520
+  | Total amount | -- |    -- |   --  | -- | 4340
 
 
 
