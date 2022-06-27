@@ -88,6 +88,9 @@ SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
   | Total amount | -- |    -- |   --  | -- | 600
 
+FLOWCHART:
+![Drawing (1)](https://user-images.githubusercontent.com/105123774/175905128-d2b681e5-0ff8-4ef0-ad31-9bb45e00691c.jpg)
+
 ## Circuit Diagram(SUBSYSTEM 3) :
 
 ![image](https://user-images.githubusercontent.com/105299035/175811631-04e6de07-a289-425c-810c-2299559dc8c7.png)
