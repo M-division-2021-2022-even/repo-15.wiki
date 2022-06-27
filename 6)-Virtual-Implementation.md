@@ -56,6 +56,8 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 6 |Relay|Electronic component|For motor working |2|300
  | Total amount | -- |    -- |   -- | | 1460
 
+## FLOWCHART (subsystem 1):
+![Screenshot (12)](https://user-images.githubusercontent.com/105123774/175899051-7c374478-f90b-42ac-a82c-b13ac0c85513.png)
 
 ## Circuit Diagram(SUBSYSTEM 2) :
 ![image](https://user-images.githubusercontent.com/105299035/175811682-3e62731f-f425-405f-85bf-7cdf61214321.png)
