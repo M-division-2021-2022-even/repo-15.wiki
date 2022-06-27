@@ -14,10 +14,11 @@ where  F : force
 
   D : perpendicular distance
 
+
+***
+
 ### Required information:
-<html>
-<body>
-<!--StartFragment-->
+
 
 RATED RPM AT 12 V | RATED TORQUE IN Kg - Cm AT 12 V
 -- | --
