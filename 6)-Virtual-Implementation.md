@@ -51,7 +51,6 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 3 | DC Motor | Alluminium | To run roller | 2 | 360
 4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 5|Breadboard|Electronic component|To make the connection|1|100|
- 
 6 | Total amount | -- |    -- |   --  | 1260
 
 
@@ -103,7 +102,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 9 | Wires |    Aluminium | Making connections | 15 | 80
 10| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 11|Breadboard|Electronic component|To make the connection|1|100|
-  | Total amount | -- |    -- |   --  | -- | 3120
+  | Total amount | -- |    -- |   --  | -- | 4520
 
 
 
