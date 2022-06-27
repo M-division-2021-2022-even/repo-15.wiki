@@ -20,7 +20,9 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 3 | Conveyor Belt | Rubber | To pass cups | 1 metre | 270
 4 | Roller | Plastic | To move belt | 2 | 100
 5 | DC Motor | Aluminium | To run roller | 1 | 180
-  | Total amount | -- |    -- |   --  | --|  2480
+6 |DC Adapter|Electronic component|Power supply|100
+7 |Relay|Electronic component|For motor working |1|150
+  | Total amount | -- |    -- |   --  | --|  2730
 
 
 
@@ -51,7 +53,8 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 3 | DC Motor | Alluminium | To run roller | 2 | 360
 4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 5|Breadboard|Electronic component|To make the connection|1|100|
-6 | Total amount | -- |    -- |   --  | 1160
+6 |Relay|Electronic component|For motor working |2|300
+ | Total amount | -- |    -- |   --  | 1460
 
 
 ## Circuit Diagram(SUBSYSTEM 2) :
@@ -102,7 +105,9 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 9 | Wires |    Aluminium | Making connections | 15 | 80
 10| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 11|Breadboard|Electronic component|To make the connection|1|100|
-  | Total amount | -- |    -- |   --  | -- |3940
+12 |DC Adapter|Electronic component|Power supply|100
+13 |Relay|Electronic component|For motor working |3|450
+  | Total amount | -- |    -- |   --  | -- |4490
 
 
 
