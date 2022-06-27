@@ -34,13 +34,9 @@ RATED RPM AT 12 V | RATED TORQUE IN Kg - Cm AT 12 V
 10 | 12
 3.5 | 30
 
-<!--EndFragment-->
-</body>
-</html>
 
-<html>
-<body>
-<!--StartFragment-->
+
+
 
 MATERIAL 1 | MATERIAL 2 | COEFFECIENT OF FRICTION
 -- | -- | --
@@ -58,9 +54,7 @@ Skin | Metals | 0.9
 Wood | Wood | 0.3
 Wood | Metal | 0.4
 
-<!--EndFragment-->
-</body>
-</html>
+
 
  ### Calculation:
   
