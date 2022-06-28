@@ -57,29 +57,53 @@ Wood | Metal | 0.4
 
 
  ### Calculation:
-  
+  Motor Selection for crusher:
 Mass of one wheel=70g 
                                                
  Mass of four wheels, M=280g=0.28kg
 
-Mu=1.16
+Mu=1
    F=M*mu
 
-=1.16 * 0.28
+=1 * 0.28
 
-=0.3248 kg
+=0.28 kg
 
    T = F * D * Factor of safety
-=0.3248 * 3.35 * 1.5
+=0.28* 3.35 * 1.5
 
-=1.0881 * 1.5
+=0.938 * 1.5
 
-=1.63 kgcm
+=1.4 kgcm
  
-We need a DC motor providing us with torque of 1.63 kg-cm which is nearly equal to 2 kg-cm. We can choose DC motor of 60 rpm.
+We need a DC motor providing us with torque of 1.4 kg-cm which is nearly equal to 2 kg-cm. We can choose DC motor of 60 rpm.
 Since we have two crushers, we need 2 DC motor of 60 rpm each.
 
 Operating Voltage = 12v
 
-Hence we will be using an adapter of 12v..
+Hence we will be using an adapter of 12v.
+
+***
+ Motor Selection for conveyer belt:
+Mass of one meter belt=180 g 
+                                               
+ Mass of 80 cm belt, M=144g=0.144kg
+
+Mu=0.56
+   F=M*mu
+
+=0.56 * 0.144
+
+=0.08 kg
+
+   T = F * D * Factor of safety
+=0.08* 3.25 * 1.5
+
+=0.39 kgcm
+ 
+We need a DC motor providing us with torque of 0.39 kg-cm which is nearly equal to 0.5 kg-cm. We can choose DC motor of 200 rpm.
+
+Operating Voltage = 12v
+
+Hence we will be using an adapter of 12v.
 
