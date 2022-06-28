@@ -58,7 +58,8 @@ Wood | Metal | 0.4
 
  ### Calculation:
   * Motor Selection for crusher:
-Mass of one wheel=70g 
+      
+     Mass of one wheel=70g 
                                                
  Mass of four wheels, M=280g=0.28kg
 
@@ -85,7 +86,8 @@ Hence we will be using an adapter of 12v.
 
 ***
  * Motor Selection for conveyer belt:
-Mass of one meter belt=180 g 
+       
+     Mass of one meter belt=180 g 
                                                
  Mass of 80 cm belt, M=144g=0.144kg
 
