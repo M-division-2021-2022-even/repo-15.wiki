@@ -89,21 +89,22 @@ Hence we will be using an adapter of 12v.
        
      Mass of one meter belt=180 g 
                                                
- Mass of 80 cm belt, M=144g=0.144kg
+ Mass of 85 cm belt=153 g
+total mass,M=153+70=223 g=0.223 kg
 
 Mu=0.56
    F=M*mu
 
-=0.56 * 0.144
+=0.56 * 0.223
 
-=0.08 kg
+=0.125 kg
 
    T = F * D * Factor of safety
-=0.08* 3.25 * 1.5
+=0.125* 3.25 * 1.5
 
-=0.39 kgcm
+=0.61kgcm
  
-We need a DC motor providing us with torque of 0.39 kg-cm which is nearly equal to 0.5 kg-cm. We can choose DC motor of 200 rpm.
+We need a DC motor providing us with torque of 0.61 kg-cm which is nearly equal to 0.8 kg-cm. We can choose DC motor of 150 rpm.
 
 Operating Voltage = 12v
 
