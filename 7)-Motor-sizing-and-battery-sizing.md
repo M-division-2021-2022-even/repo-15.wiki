@@ -109,3 +109,4 @@ Operating Voltage = 12v
 
 Hence we will be using an adapter of 12v.
 
+For Arduino, obstacle IR sensor and LED:5v,2A Adapter is required.
