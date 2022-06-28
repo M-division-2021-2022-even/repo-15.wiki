@@ -112,24 +112,42 @@ Hence we will be using an adapter of 12v.
 
 ## Adapter Sizing Calculation:
 
-The dc motor requires about 300 mA of current and 5V of volatge.
-Total current for stepper motors = (300)(3)= 900 mA
+The dc motor requires about 300 mA of current and 12V of volatge.
+
+Total current for DC motors = (300)(3)= 900 mA
+
 IR sensor requires 20mA of current.
+
 Total current for IR sensor = (20)(2)= 40mA
+
 LED Display requires 5mA of current.
+
 Total current for LED bulbs = (5)(1)
+
 LED Display requires 5mA of current.
+
 Total current for LCD display = (5)(1)
+
 Arduino keypad requires 1mA of current.
+
 Buzzer requires 20mA of current.
+
 Total current for Arduino keypad= (1)(1)
+
 I=900+40+5+5+20+1
+
 = 970mA
+
 Total current required = I * (factor of safety)
+
                    = (970)(1.5)
+
                    =1455mA
+
                    =1.5A
+
                    
+
 We require an adaptor of 5V and 2A specificati
 
 
