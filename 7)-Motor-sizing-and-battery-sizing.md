@@ -116,13 +116,9 @@ The dc motor requires about 300 mA of current and 12V of volatge.
 
 Total current for DC motors = (300)(3)= 900 mA
 
-IR sensor requires 20mA of current.
+IR sensor requires 20mA of current and works at 5V.
 
 Total current for IR sensor = (20)(2)= 40mA
-
-LED Display requires 5mA of current.
-
-Total current for LED bulbs = (5)(1)
 
 LED Display requires 5mA of current.
 
@@ -134,20 +130,23 @@ Buzzer requires 20mA of current.
 
 Total current for Arduino keypad= (1)(1)
 
-I=900+40+5+5+20+1
+I1=900mA
+I2=71mA
 
-= 970mA
 
-Total current required = I * (factor of safety)
 
-                   = (970)(1.5)
+ Current required = I1 * (factor of safety)
 
-                   =1455mA
+                   = (900)(1.5)
+
+                   =1350mA
 
                    =1.5A
 
-                   
+current required = I2 * factory of safety
+                  =66*1.5
+                  =100mA
 
-We require an adaptor of 5V and 2A specificati
+We require one adaptor of 12V and 1.5A (or 2A) specifications and another adapter of 5V 1A specifications.
 
 
