@@ -122,6 +122,11 @@ Total current for IR sensor = (20)(2)= 40mA
 
 LED Display requires 5mA of current.
 
+Total current for LED display = (5)(1)
+
+
+LCD Display requires 5mA of current.
+
 Total current for LCD display = (5)(1)
 
 Arduino keypad requires 1mA of current.
@@ -131,6 +136,7 @@ Buzzer requires 20mA of current.
 Total current for Arduino keypad= (1)(1)
 
 I1=900mA
+
 I2=71mA
 
 
@@ -144,8 +150,8 @@ I2=71mA
                    =1.5A
 
 current required = I2 * factory of safety
-                  =66*1.5
-                  =100mA
+                  =71*1.5
+                  =106.50mA
 
 We require one adaptor of 12V and 1.5A (or 2A) specifications and another adapter of 5V 1A specifications.
 
