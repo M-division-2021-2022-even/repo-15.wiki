@@ -61,24 +61,28 @@ Wood | Metal | 0.4
       
      Mass of one wheel=70g 
                                                
- Mass of four wheels, M=280g=0.28kg
+ Mass of four wheels=280g=0.28kg
+Mass of 1 rod=170 g
+mass of 2 rod=340 g
+total mass,M=0.28+0.34
+            =0.62 kg
 
 Mu=1
    F=M*mu
 
-=1 * 0.28
+=1 * 0.62
 
-=0.28 kg
+=0.62 kg
 
    T = F * D * Factor of safety
-=0.28* 3.35 * 1.5
+=0.62* 3.35 * 1.5
 
-=0.938 * 1.5
+=2.077 * 1.5
 
-=1.4 kgcm
+=3.12 kgcm
  
-We need a DC motor providing us with torque of 1.4 kg-cm which is nearly equal to 2 kg-cm. We can choose DC motor of 60 rpm.
-Since we have two crushers, we need 2 DC motor of 60 rpm each.
+We need a DC motor providing us with torque of 3.12 kg-cm which is nearly equal to 4 kg-cm. We can choose DC motor of 30 rpm.
+Since we have two crushers, we need 2 DC motor of 30 rpm each.
 
 Operating Voltage = 12v
 
