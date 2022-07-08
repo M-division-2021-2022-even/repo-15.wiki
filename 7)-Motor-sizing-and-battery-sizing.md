@@ -62,10 +62,11 @@ Wood | Metal | 0.4
      Mass of one wheel=70g 
                                                
  Mass of four wheels=280g=0.28kg
-Mass of 1 rod=170 g
-mass of 2 rod=340 g
-total mass,M=0.28+0.34
-            =0.62 kg
+         
+      Mass of 1 rod=170 g
+            mass of 2 rod=340 g
+          total mass,M=0.28+0.34
+                     =0.62 kg
 
 Mu=1
    F=M*mu
