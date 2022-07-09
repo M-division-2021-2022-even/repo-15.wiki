@@ -155,9 +155,12 @@ I2=71mA
                    =1.08A
 
 current required = I2 * factory of safety
-                  =71*1.
+                  =71*1.2
+
                   =85.20mA
+
 Total current = 1.08+0.0825
+
               =1.1625mA
 
 We require one adaptor of 12V and 1.5A specifications and another adapter of 5V 1A specifications.
