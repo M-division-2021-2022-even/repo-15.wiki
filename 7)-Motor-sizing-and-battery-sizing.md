@@ -119,7 +119,9 @@ Hence we will be using an adapter of 12v.
 
 The dc motor requires about 300 mA of current and 12V of volatge.
 
-Total current for DC motors = (300)(3)= 900 mA
+Total current for DC motors :
+                            = (300)(3)
+                            = 900 mA
 
 IR sensor requires 20mA of current and works at 5V.
 
