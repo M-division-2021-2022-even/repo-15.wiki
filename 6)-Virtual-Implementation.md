@@ -40,7 +40,7 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 ## ROLLER MECHANISM :
-![image](https://user-images.githubusercontent.com/105299035/175801921-292733a7-1576-4569-b1b2-7a5fa212ed59.png)
+![image](https://user-images.githubusercontent.com/105299035/178213097-cc99dcd2-2958-4d9a-ba9e-9ed642a09270.png)
 
 
 
@@ -139,7 +139,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ***
 
 **2** 
-![image](https://user-images.githubusercontent.com/105299035/175801705-850f67ff-f0ac-4a38-b998-5b09b4f12f9a.png)
+![image](https://user-images.githubusercontent.com/105299035/178213282-9fb66f4d-7b4e-41bc-9811-6daf029c504a.png)
 
 
 
