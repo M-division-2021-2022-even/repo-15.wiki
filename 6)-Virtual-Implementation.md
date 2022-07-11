@@ -63,7 +63,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ![Flowchart (1)](https://user-images.githubusercontent.com/105123774/175902287-61f6ccb2-554a-49a1-85da-ba06c0dda9ca.jpg)
 
 ## Circuit Diagram(SUBSYSTEM 2) :
-![image](https://user-images.githubusercontent.com/105299035/175811682-3e62731f-f425-405f-85bf-7cdf61214321.png)
+![image](https://user-images.githubusercontent.com/105299035/178225508-a328318e-2168-487a-b78d-66df2cd2b7c1.png)
 
 
 
