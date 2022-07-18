@@ -92,24 +92,26 @@ Hence we will be using an adapter of 12v.
 ***
  * Motor Selection for conveyer belt:
        
-     Mass of one meter belt=180 g 
+ 
                                                
- Mass of 85 cm belt=153 g
-total mass,M=153+70=223 g=0.223 kg
+ Mass of  belt=350 g
+mass of roller=80 g
+mass of nylon rod=160 g
+total mass,M=350+80+160=590 g=0.59 kg
 
 Mu=0.56
    F=M*mu
 
-=0.56 * 0.223
+=0.56 * 0.59
 
-=0.125 kg
+=0.342 kg
 
    T = F * D * Factor of safety
-=0.125* 3.25 * 1.5
+=0.342* 3.25 * 1.5
 
-=0.61kgcm
+=1.67kgcm
  
-We need a DC motor providing us with a torque of 0.61 kg-cm which is nearly equal to 0.8 kg-cm. We can choose DC motor of 150 rpm.
+We need a DC motor providing us with a torque of 1.67 kg-cm which is nearly equal to 2 kg-cm. We can choose DC motor of 60 rpm.
 
 Operating Voltage = 12v
 
