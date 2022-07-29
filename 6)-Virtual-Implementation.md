@@ -76,17 +76,15 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 ![image](https://user-images.githubusercontent.com/105299035/175809847-f50c45f4-c3be-4eb8-b04e-103f14783632.png)
 
-## Buzzer :
-![image](https://user-images.githubusercontent.com/105299035/175811536-facaae83-6ef5-4c77-a5a9-10ee5341ac57.png)
 
 ## BILL OF MATERIALS (SUBSYSTEM 3):
 
 SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | IR sensor | Electronic Component |Sense the cups | 1 | 100
-2 | Buzzer | Electronic componenet| Indicate when bin is full | 1 | 100
-3 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
-  | Total amount | -- |    -- |   --  | -- | 600
+
+2 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
+  | Total amount | -- |    -- |   --  | -- | 200
 
 FLOWCHART:
 ![Drawing (1)](https://user-images.githubusercontent.com/105123774/175905128-d2b681e5-0ff8-4ef0-ad31-9bb45e00691c.jpg)
@@ -105,7 +103,6 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | IR Sensor | Electronic Component | To sense cups | 2 | 200
 2 | Switch | Electronic Component | To control power input | 2 | 100
 3 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
-4 | Buzzer | Electronic Component | Indicate when bin is full | 1 | 100
 5 | DC Motor | Aluminium | To run roller | 3 | 540
 6 | Conveyor Belt | Rubber | To pass cups | 1 meter | 270
 7 | Roller | Plastic | To move belt | 2 | 100
