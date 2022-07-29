@@ -54,7 +54,6 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 1 | Switch | Electronic Component | To control power input | 2 | 100
 2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
 3 | DC Motor | Alluminium | To run roller | 2 | 360
-4| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 5|Breadboard|Electronic component|To make the connection|1|100|
 6 |Relay|Electronic component|For motor working |2|300
  | Total amount | -- |    -- |   -- | | 1460
@@ -82,7 +81,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 -- | -- | -- | -- | -- | --
 1 | IR sensor | Electronic Component |Sense the cups | 1 | 100
-
+2| LCD Display | Electronic component| To display count of crushed cups| 1 |200
 2 | IR Sensor | Electronic Component | Bin full alert | 1 | 100
   | Total amount | -- |    -- |   --  | -- | 200
 
