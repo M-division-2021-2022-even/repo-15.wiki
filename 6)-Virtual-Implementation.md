@@ -119,8 +119,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 ***
 
 ## FLOWCHART
-![Flowchart (1) (2)](https://user-images.githubusercontent.com/105123774/175919411-b3d81885-cba8-4049-8780-a763a86de696.jpg)
-
+![Screenshot (62)](https://user-images.githubusercontent.com/105123774/181715433-73a0c90b-93f4-4981-ad78-0fa8d6c270c3.png)
 
 ## FINAL CIRCUIT DIAGRAM :
 
