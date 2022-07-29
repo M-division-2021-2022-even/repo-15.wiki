@@ -86,7 +86,9 @@ SNO | COMPONENT NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
   | Total amount | -- |    -- |   --  | -- | 200
 
 FLOWCHART:
-![Drawing (1)](https://user-images.githubusercontent.com/105123774/175905128-d2b681e5-0ff8-4ef0-ad31-9bb45e00691c.jpg)
+
+![Sparsh](https://user-images.githubusercontent.com/105299035/181729313-25903b66-1fb8-4f2a-93cf-c79ae534f00e.jpeg)
+
 
 ## Circuit Diagram(SUBSYSTEM 3) :
 
