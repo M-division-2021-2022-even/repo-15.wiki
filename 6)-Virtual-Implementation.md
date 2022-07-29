@@ -125,7 +125,7 @@ SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 ## FINAL CIRCUIT DIAGRAM :
 
-![image](https://user-images.githubusercontent.com/105299035/175890810-78d171df-a803-40a2-9e40-01dc1028403c.png)
+![image](https://user-images.githubusercontent.com/105299035/181701582-008ee3a1-2ac1-448f-b19c-1c76d40869cd.png)
 
 ***
 
