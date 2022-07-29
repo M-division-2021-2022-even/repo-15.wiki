@@ -38,8 +38,7 @@ By studying and analyzing the pugh chart we can clearly select design 1 has our 
 ![image](https://user-images.githubusercontent.com/105299035/170937826-764b43bd-c043-483b-9d6c-9d9e72f660f6.png)
 
 ## FUNCTION CLUSTERING :-
-![image](https://user-images.githubusercontent.com/105299035/179400351-b5819749-9d7a-42a0-8c0a-cbf388c3216c.png)
-
+![image](https://user-images.githubusercontent.com/105299035/181700921-fb399510-fbbe-45f2-a3b9-fe68cd2044f2.png)
 ## INTERACTION BETWEEN SUBSYSTEMS
 <html>
 <body>
