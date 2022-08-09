@@ -20,8 +20,7 @@
 
 
 ## FUNCTION TREE :-
-![image](https://user-images.githubusercontent.com/105299035/170968375-71158d74-b913-4d2f-b066-926d03a5335c.png)
-
+![image](https://user-images.githubusercontent.com/105299035/183703275-43d7bdc8-1f1d-4f7b-b534-1543a5d6f036.png)
 
 
 ***
