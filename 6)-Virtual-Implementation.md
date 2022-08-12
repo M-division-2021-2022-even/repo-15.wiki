@@ -1,4 +1,36 @@
-# Subsystem-1:-
+
+## SUBSYSTEM 1:-
+
+
+## ROLLER MECHANISM :
+![image](https://user-images.githubusercontent.com/105299035/178213097-cc99dcd2-2958-4d9a-ba9e-9ed642a09270.png)
+
+
+
+
+## BILL OF MATERIALS FOR SUBSYSTEM 2:
+
+
+
+SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
+-- | -- | -- | -- | -- | --
+1 | Switch | Electronic Component | To control power input | 2 | 100
+2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
+3 | DC Motor | Alluminium | To run roller | 2 | 360
+5|Breadboard|Electronic component|To make the connection|1|100|
+6 |Relay|Electronic component|For motor working |2|300
+ | Total amount | -- |    -- |   -- | | 1460
+
+## FLOWCHART (subsystem 2):
+![Flowchart (1)](https://user-images.githubusercontent.com/105123774/175902287-61f6ccb2-554a-49a1-85da-ba06c0dda9ca.jpg)
+
+## Circuit Diagram(SUBSYSTEM 2) :
+![image](https://user-images.githubusercontent.com/105299035/178225662-158082d3-b4cc-470b-a244-bf3dc9ee23a2.png)
+
+
+
+***
+# Subsystem-2:-
 **3-D Models :**
 ## Input Funnel :
 
@@ -34,39 +66,6 @@ SNO | COMPONET   NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
 
 
 
-
-
-## SUBSYSTEM 2:-
-
-
-## ROLLER MECHANISM :
-![image](https://user-images.githubusercontent.com/105299035/178213097-cc99dcd2-2958-4d9a-ba9e-9ed642a09270.png)
-
-
-
-
-## BILL OF MATERIALS FOR SUBSYSTEM 2:
-
-
-
-SNO | COMPONET NAME | MATERIAL TYPE | DESCRIPTION | QUANTITY | AMOUNT
--- | -- | -- | -- | -- | --
-1 | Switch | Electronic Component | To control power input | 2 | 100
-2 | Tyres | Plastic body with rubber coating | Making roller | 8 | 400
-3 | DC Motor | Alluminium | To run roller | 2 | 360
-5|Breadboard|Electronic component|To make the connection|1|100|
-6 |Relay|Electronic component|For motor working |2|300
- | Total amount | -- |    -- |   -- | | 1460
-
-## FLOWCHART (subsystem 2):
-![Flowchart (1)](https://user-images.githubusercontent.com/105123774/175902287-61f6ccb2-554a-49a1-85da-ba06c0dda9ca.jpg)
-
-## Circuit Diagram(SUBSYSTEM 2) :
-![image](https://user-images.githubusercontent.com/105299035/178225662-158082d3-b4cc-470b-a244-bf3dc9ee23a2.png)
-
-
-
-***
 
 ## SUBSYSTEM 3:-
 ## Indicating Unit:
