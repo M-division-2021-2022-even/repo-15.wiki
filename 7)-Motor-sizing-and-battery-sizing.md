@@ -119,7 +119,7 @@ Hence we will be using an adapter of 12v.
 
 ## Adapter Sizing Calculation:
 
-The dc motor requires about 300 mA of current and 12V of volatge.
+The dc motor requires about 300 mA of current and 12V .
 
 Total current for DC motors :
                             = (300)(3)
@@ -127,12 +127,7 @@ Total current for DC motors :
 
 IR sensor requires 20mA of current and works at 5V.
 
-Total current for IR sensor = (20)(2)= 40mA
-
-LED Display requires 5mA of current.
-
-Total current for LED display = (5)(1)
-
+Total current for IR sensor = (20)(1)= 20mA
 
 LCD Display requires 5mA of current.
 
@@ -140,13 +135,13 @@ Total current for LCD display = (5)(1)
 
 Arduino keypad requires 1mA of current.
 
-Buzzer requires 20mA of current.
+LED needs on 175mA of current.
 
 Total current for Arduino keypad= (1)(1)
 
 I1=900mA
 
-I2=71mA
+I2=200mA
 
 
 
@@ -159,13 +154,13 @@ I2=71mA
                    =1.08A
 
 current required = I2 * factory of safety
-                  =71*1.2
+                  =200*1.2
+                  =240mA
+                  =0.24A
 
-                  =85.20mA
+Total current = 1.08+0.24
 
-Total current = 1.08+0.0825
-
-              =1.1625mA
+              =1.32mA
 
 We require one adaptor of 12V and 1.5A specifications and another adapter of 5V 1A specifications.
 
