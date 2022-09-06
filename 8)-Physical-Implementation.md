@@ -7,6 +7,7 @@
 
 ![image](https://user-images.githubusercontent.com/105299035/184327856-3ddc7936-64f8-48cc-b03a-dae16b7625a6.png)
 
+Crusher
 ## Sprint 2 :
 **Mechanism :** _Belt Drive_ 
 
@@ -14,10 +15,12 @@
 
 ![image](https://user-images.githubusercontent.com/105299035/184329452-20ca8aa9-f764-41a1-a3cd-9ebb7811c3f9.png)
 
+Conveyer Belt
 ## Sprint 3 : 
 **Mechanism :** _LCD Display_
 
-**Statement :** _In Sprint 3 we have made a indicating unit which contains a LCD Screen and a IR sensor, the ir sensor will detect the number of cups that are entering to the crusher and will indicate the count of cups with the LCD which will display the count of cups as " CUPS ARE : "_
+**Statement:** _In Sprint 3 we have made an indicating unit which contains a LCD Screen and a IR sensor, the IR sensor will detect the number of cups that are entering to the crusher and will indicate the count of cups with the LCD which will display the count of cups as " CUPS ARE : "_
 
 ![image](https://user-images.githubusercontent.com/105299035/184330929-1aa1bdb5-bd63-4394-bd82-669011793d5d.png)
 
+LCD and IR sensor
