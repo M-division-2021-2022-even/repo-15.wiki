@@ -27,8 +27,7 @@
 15 | Do you want to store the crushed cups in a container? | Proper Storage |   | Yes |  
 16 | What's the purpose of the machine? | Commercial use | Yes |   |  
 17 | What's the size of the machine? | 3 cubic ft. |   |   | Yes
-18 | Will their be indicator for storage bin? | Bin full Buzzer |   | Yes |  
-19 | At what extent do you want to reduce size?       |                                 Approx. 75% of original size ||| Yes
+18 | At what extent do you want to reduce size?       |                                 Approx. 75% of original size ||| Yes
 
 
 
@@ -98,8 +97,6 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 
 ***
 ## FUNCTION 
-•Indicator for storage.
-
 •Crush/shred cups properly.
 
 •Container for storing wastes.
@@ -107,7 +104,7 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 •Commercial level working.
  
 • Display the count of cups
-* Bin full alert.
+
 
 
 
@@ -115,4 +112,4 @@ Design a cubical-shaped automatic cup crushing machine which is portable and use
 ***
 ## **_PROBLEM DEFINITION :_**
 
-Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered  and have a volume of 3 cubic feet and cups should be crushed to 75% of their initial size. The machine should be portable weighing less than 4 kg and should cost less than Rs 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher. Efficient storage should be provided for the storage of crushed cups. The machine is provided an indicator to detect storage of bin.
+Design an automatic cup crushing machine which is hygienic, and user-friendly. The crusher mechanism has to take place within the machine for safety purposes and the machine should be covered and have a volume of 3 cubic feet and cups should be crushed to 75% of their initial size. The machine should be portable weighing less than 4 kg and should cost less than Rs 4000. The machine must be able to give an indication after completion of the crushing. An automatic belt driver is able to carry cups to the crusher. Efficient storage should be provided for the storage of crushed cups.
