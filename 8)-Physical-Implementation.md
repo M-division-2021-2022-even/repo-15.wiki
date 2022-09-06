@@ -1,4 +1,4 @@
-## Topic : Paper Cup Crushing Machine 
+##  Paper Cup Crushing Machine 
 
 ## Sprint 1 :
 **Mechanism :** _Roller Crusher_
@@ -14,6 +14,7 @@ Crusher
 **Statement :** _In Sprint 2 we have made a passing unit which will help the cup to pass into our roller mechanism(Sprint 1), it includes a conveyor belt assemble and a hooper, cups will be dropped into the hooper and conveyor belt will pass that in between our roller crusher._
 
 ![image](https://user-images.githubusercontent.com/105299035/184329452-20ca8aa9-f764-41a1-a3cd-9ebb7811c3f9.png)
+![image](https://user-images.githubusercontent.com/105123774/188626734-eb88051f-1f7b-4cd5-b6e2-8dcd6c2df6cc.png)
 
 Conveyer Belt
 ## Sprint 3 : 
